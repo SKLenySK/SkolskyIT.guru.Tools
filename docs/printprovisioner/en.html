@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>PrintProvisioner 1.1.19 | Tools | Školský IT Guru</title>
+<meta name="description" content="Builds a network printer installation package for Microsoft Intune, tests it and uploads it.">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cal-sans-latin.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="container">
+<a class="brand" href="https://web.skolskyit.guru/" title="Školský IT Guru"><img src="../assets/logo.png" alt="Školský IT Guru" width="190" height="64"></a>
+<nav class="menu"><a href="https://web.skolskyit.guru/">Home</a><a href="https://web.skolskyit.guru/clanky">Articles</a><a href="https://web.skolskyit.guru/navody">Guides</a><a class="on" href="../en.html">Tools</a><a href="https://web.skolskyit.guru/powershell">PowerShell</a><a href="https://web.skolskyit.guru/o-autorovi">About</a><a href="https://web.skolskyit.guru/kontakt">Contact</a></nav>
+<nav class="lang"><a href="./">SK</a><a href="en.html" class="on">EN</a></nav>
+</div></header>
+<section class="hero"><div class="container">
+<h1>PrintProvisioner</h1>
+<span class="plaque">Intune · Version 1.1.19</span>
+<p>Builds a network printer installation package for Microsoft Intune, tests it and uploads it.</p>
+<div class="actions">
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.1.19/SITGPrintProvisioner.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download SITGPrintProvisioner.exe</a>
+<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.1.19">Release on GitHub</a>
+</div>
+</div></section>
+<main><div class="container narrow">
+<div class="card">
+<div class="facts" style="margin-top:0">
+<div><span class="label">Version</span><span class="value">1.1.19</span></div>
+<div><span class="label">Released</span><span class="value">27 December 2026</span></div>
+<div><span class="label">Size</span><span class="value">389 KB</span></div>
+<div><span class="label">Download</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.1.19/SITGPrintProvisioner.exe">SITGPrintProvisioner.exe</a></span></div>
+</div>
+<p class="req"><strong>Requirements:</strong> Windows 10/11 and administrator rights. Uploading to Intune needs an account that can manage apps.</p>
+<div class="hash">SHA-256: 26c5d9d49427370509531693ad5eb090f08b56320840c42312861f45f17854ae</div>
+</div>
+<p>PrintProvisioner turns network printer details and a driver folder into a complete installation package
+for Microsoft Intune (Win32 app). It can test the package on your computer and upload it to Intune.</p>
+<h2 id="moving-from-an-older-version">Moving from an older version</h2>
+<p>If you have version 1.1.17 or older, download this version once by hand:</p>
+<ol>
+<li>Download <code>SITGPrintProvisioner.exe</code> with the button above.</li>
+<li>Close PrintProvisioner and replace the original file with the downloaded one.</li>
+<li>Run it. Projects (<code>.prcfg</code>) and settings are kept.</li>
+</ol>
+<p>Those versions cannot update to this one by themselves because it is signed with a renewed certificate.
+Later updates run directly in the app.</p>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Driver</strong> – reads exact model names from the INF file and warns if it belongs to a scanner or fax.</li>
+<li><strong>Print preferences</strong> – color, duplex and other settings as defaults for all users. Takes them from
+a local printer or captures the changes you make in it.</li>
+<li><strong>Package</strong> – install, uninstall and detection scripts, packed into <code>.intunewin</code>.</li>
+<li><strong>Test on this computer</strong> – installation, detection, test page and uninstall. If the test fails, the
+app cleans up after itself.</li>
+<li><strong>Upload to Intune</strong> – sign in through the browser, then the app is created or updated. You assign it
+to groups in Intune.</li>
+<li><strong>Slovak and English.</strong></li>
+</ul>
+<h2 id="running-it">Running it</h2>
+<p>Download <code>SITGPrintProvisioner.exe</code> and run it. No installation is needed. The app asks for
+administrator rights because the test installs drivers and printers.</p>
+<p>The file is signed with the <em>Mgr. Michal Lenhart – IT services</em> certificate. Until a new file builds
+reputation, Windows SmartScreen may show a warning – check the publisher and choose
+<em>More info → Run anyway</em>.</p>
+<h2 id="privacy">Privacy</h2>
+<p>At startup the app downloads a small <code>latest.json</code> file from this site to see whether a new version is
+available. At most once an hour it sends anonymous statistics to skolskyit.guru: the version number and
+a random installation ID, with no details about the school, user or printers. It sends the package and app details to your Intune only when you start the upload. It
+downloads Microsoft's <code>IntuneWinAppUtil.exe</code> from GitHub if it is missing and you confirm the download.</p>
+<h2 id="license">License</h2>
+<p>Free for schools and school facilities.</p>
+<pre><code class="language-text">PrintProvisioner - license
+============================
+
+PrintProvisioner is a tool developed and provided by the Skolsky IT guru
+project (skolskyit.guru), author Michal Lenhart.
+
+1. Free use for schools
+   The compiled application (SITGPrintProvisioner.exe) is intended and
+   provided FREE OF CHARGE for use in schools and school facilities -
+   primarily as a tool for school IT administrators to prepare printer
+   installation packages for Microsoft Intune.
+
+2. Further distribution
+   The application (the whole folder as it was provided - the .exe, this
+   license file, and the accompanying documentation) may be freely
+   distributed further among schools and school facilities, unchanged.
+   It is not permitted to sell the application, offer it for payment, or
+   present it as your own work.
+
+3. Source code
+   The application's source code is NOT part of this license and is not
+   publicly available. It is not permitted to decompile the compiled
+   application, reverse-engineer it, or derive other works from it, except
+   to the extent expressly permitted by mandatory law.
+
+4. Modifications
+   Modifying the contents of the compiled file SITGPrintProvisioner.exe or
+   creating derivative versions of it is not permitted.
+
+5. Warranty
+   The application is provided &quot;AS IS&quot;, without any warranty. The author is
+   not liable for damages arising from the use or inability to use this
+   application, including (but not limited to) damage caused by incorrect
+   printer, driver, or Microsoft Intune deployment configuration. Before
+   deploying at a school, the package should always be tested (tab
+   &quot;6. Test on this PC&quot;).
+
+6. Other rights
+   All rights not expressly granted in points 1 and 2 above remain
+   reserved to the author / the Skolsky IT guru project.
+
+Copyright (c) 2026 Michal Lenhart / Skolsky IT guru (skolskyit.guru).
+
+Contact and support: https://skolskyit.guru
+</code></pre>
+
+<h2>What's new in 1.1.19</h2>
+<div class="card notes"><ul>
+<li><strong>Updates from GitHub.</strong> The app looks for new versions on the SkolskyIT.guru tools page on GitHub
+instead of skolskyit.guru. Anonymous usage statistics (version and a random installation ID) are unchanged.</li>
+<li><strong>Moving from older versions (1.1.17 and earlier) must be done once by hand:</strong> download
+<code>SITGPrintProvisioner.exe</code> and replace the original file with it. Those versions do not accept the new
+one by themselves because it is signed with a renewed certificate. Projects and settings are kept.</li>
+<li>Later versions install directly from the app, even after the certificate is renewed again.</li>
+<li>The app also starts on computers where policy blocks running PowerShell scripts.</li>
+</ul>
+</div>
+<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.1.19">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+<a class="back" href="../en.html">← All tools</a>
+
+</div></main>
+<footer class="site-footer"><div class="container">
+<p>© 2026 Školský IT Guru · Files are signed with the certificate <strong>Mgr. Michal Lenhart - IT services</strong></p>
+<p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
+</div></footer>
+</body>
+</html>

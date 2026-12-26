@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T21:33:19Z",
+  "generated": "2026-12-26T23:11:30Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
   "tools": [
     {
@@ -23,6 +23,27 @@
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.2",
       "notes": "- **Úvodná obrazovka (splash)** pri štarte: logo SkolskyIT.guru Intune Monitor, verzia a priebežne\n  to, čo sa práve načítava. Zavrie sa po úvodnom načítaní (najskôr po 6 s).",
       "notes_en": "- **Splash screen** at startup: SkolskyIT.guru Intune Monitor artwork, the version and what is\n  being loaded right now. It closes after the initial load (after 6 s at the earliest)."
+    },
+    {
+      "id": "printprovisioner",
+      "name": "PrintProvisioner",
+      "summary": {
+        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it.",
+        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá."
+      },
+      "category": "Intune",
+      "status": "stable",
+      "version": "1.1.19",
+      "released": "2026-12-27",
+      "tag": "printprovisioner/v1.1.19",
+      "exe_name": "SITGPrintProvisioner.exe",
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.1.19/SITGPrintProvisioner.exe",
+      "exe_sha256": "26c5d9d49427370509531693ad5eb090f08b56320840c42312861f45f17854ae",
+      "exe_size": 398128,
+      "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/printprovisioner/",
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.1.19",
+      "notes": "- **Aktualizácie z GitHubu.** Aplikácia hľadá nové verzie na stránke nástrojov SkolskyIT.guru na GitHube,\n  nie na skolskyit.guru. Anonymná štatistika použitia (verzia a náhodné ID inštalácie) sa nemení.\n- **Prechod z verzie 1.1.17 a starších treba urobiť raz ručne:** stiahnite `SITGPrintProvisioner.exe`\n  a nahraďte ním pôvodný súbor. Tieto verzie novú neprijmú samy, lebo je podpísaná obnoveným\n  certifikátom. Projekty a nastavenia zostanú zachované.\n- Ďalšie verzie sa už nainštalujú priamo z aplikácie, aj po budúcej obnove certifikátu.\n- Aplikácia sa spustí aj na počítači, kde politika zakazuje spúšťanie skriptov PowerShell.",
+      "notes_en": "- **Updates from GitHub.** The app looks for new versions on the SkolskyIT.guru tools page on GitHub\n  instead of skolskyit.guru. Anonymous usage statistics (version and a random installation ID) are unchanged.\n- **Moving from older versions (1.1.17 and earlier) must be done once by hand:** download\n  `SITGPrintProvisioner.exe` and replace the original file with it. Those versions do not accept the new\n  one by themselves because it is signed with a renewed certificate. Projects and settings are kept.\n- Later versions install directly from the app, even after the certificate is renewed again.\n- The app also starts on computers where policy blocks running PowerShell scripts."
     }
   ]
 }
