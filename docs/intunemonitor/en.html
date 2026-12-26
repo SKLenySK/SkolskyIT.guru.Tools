@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Intune Monitor 1.1.0 | Tools | Školský IT Guru</title>
+<title>Intune Monitor 1.2.0 | Tools | Školský IT Guru</title>
 <meta name="description" content="Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cal-sans-latin.woff2">
@@ -19,23 +19,23 @@
 </div></header>
 <section class="hero"><div class="container">
 <h1>Intune Monitor</h1>
-<span class="plaque">Intune · Version 1.1.0</span>
+<span class="plaque">Intune · Version 1.2.0</span>
 <p>Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.</p>
 <div class="actions">
-<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download SITGIntuneMonitor.exe</a>
-<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0">Release on GitHub</a>
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.0/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download SITGIntuneMonitor.exe</a>
+<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.0">Release on GitHub</a>
 </div>
 </div></section>
 <main><div class="container narrow">
 <div class="card">
 <div class="facts" style="margin-top:0">
-<div><span class="label">Version</span><span class="value">1.1.0</span></div>
+<div><span class="label">Version</span><span class="value">1.2.0</span></div>
 <div><span class="label">Released</span><span class="value">26 December 2026</span></div>
-<div><span class="label">Size</span><span class="value">120 KB</span></div>
-<div><span class="label">Download</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe">SITGIntuneMonitor.exe</a></span></div>
+<div><span class="label">Size</span><span class="value">220 KB</span></div>
+<div><span class="label">Download</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.0/SITGIntuneMonitor.exe">SITGIntuneMonitor.exe</a></span></div>
 </div>
 <p class="req"><strong>Requirements:</strong> Windows 10/11 enrolled in Intune. Administrator rights (the app asks for them; without them it runs in limited mode).</p>
-<div class="hash">SHA-256: 95de565be34392b87f62fc7a1b7fa798cd6b5f0e7e546d7c46eb9a363812c797</div>
+<div class="hash">SHA-256: d86a235213f3746c02cd2ff128d409bd8ad6487ebd08314c73a448fd47e8fa2e</div>
 </div>
 <p>Intune Monitor shows live what Intune is doing on a computer right now: MDM sync, Win32 app
 installations, remediations and scripts. When something goes wrong, one button collects everything
@@ -54,6 +54,8 @@ what is running right now.</li>
 <li><strong>Collect diagnostics (ZIP)</strong> – IME logs, events, registry, MdmDiagnosticsTool, dsregcmd, network,
 certificates, winget and more. Quick collection takes under a minute, full 2–5 minutes.</li>
 <li><strong>Slovak and English</strong> – language switch in the top right corner.</li>
+<li><strong>Automatic updates</strong> – the app finds a new version by itself, downloads it, checks the
+signature and SHA-256 and restarts.</li>
 </ul>
 <h2 id="running-it">Running it</h2>
 <p>Download <code>SITGIntuneMonitor.exe</code> and run it. No installation is needed. The app asks for
@@ -62,29 +64,102 @@ administrator rights because Intune logs and registry are readable by administra
 reputation, Windows SmartScreen may show a warning – check the publisher and choose
 <em>More info → Run anyway</em>.</p>
 <h2 id="privacy">Privacy</h2>
-<p>The app sends nothing anywhere; everything stays on the computer. The diagnostics ZIP contains the
+<p>The app sends nothing anywhere; everything stays on the computer. At startup it only downloads
+a small <code>latest.json</code> file from this site to see whether a new version is available. The diagnostics ZIP contains the
 device name, user names, UPNs, the tenant ID and the installed software list – send it only to the
 administrator who manages the device.</p>
+<h2 id="license">License</h2>
+<p>Free for schools and school facilities of all levels, their founders, individuals (personal,
+non-commercial use), non-profit organisations and their IT service providers. The software may not
+be sold, modified or published outside this site; commercial use only by agreement with the author.
+The app shows the agreement for acceptance on first start; later it is in the <em>About</em> window.</p>
+<pre><code class="language-text">LICENSE AGREEMENT – SkolskyIT.guru Intune Monitor
+Free use in schools and for non-commercial purposes, version 1.0 (26 December 2026)
 
-<h2>What's new in 1.1.0</h2>
-<div class="card notes"><p>First public release.</p>
-<ul>
-<li><strong>Slovak and English</strong> with a language switch in the window header. Defaults to the Windows
-language and remembers the choice. The diagnostics ZIP is created in the selected language too
-(README, file names, overviews). Command-line parameter <code>-Lang sk|en</code>.</li>
-<li>Live view of what Intune is doing on the computer: Intune Management Extension logs, MDM events,
-processes started by IME, and plain-language summaries (sync, Win32 apps, remediations, scripts).</li>
-<li><strong>History</strong> option: 1 h, 6 h, 24 h, 3 days, 7 days or everything available. Loads in the
-background, the window is ready immediately.</li>
-<li>Device overview (Entra/MDM enrollment, IME service, pending reboot), Win32 app state,
-remediations and scripts.</li>
-<li>Buttons: Intune sync, app check-in, IME service restart.</li>
-<li><strong>Collect diagnostics (ZIP)</strong>: IME logs, events, registry, MdmDiagnosticsTool, dsregcmd, network,
-certificates, winget and more. Quick or full collection, range follows the history setting.</li>
-<li>Runs as administrator (asks for elevation); limited mode without admin rights.</li>
+1. Licensor and software
+The licensor and copyright holder is Mgr. Michal Lenhart - IT services (the &quot;licensor&quot;). This
+agreement covers the SkolskyIT.guru Intune Monitor application, its updates and documentation
+(the &quot;software&quot;). Official source of the software:
+https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/
+
+2. Who may use the software free of charge
+a) schools and school facilities of all levels (nursery, primary, secondary, universities,
+   art schools, leisure centres and similar),
+b) their founders (governing bodies) when managing school devices,
+c) individuals for personal, non-commercial use,
+d) non-profit organisations (for example civic associations, foundations, non-profit
+   organisations providing public-benefit services) for non-commercial purposes,
+e) employees, volunteers and IT service providers of the parties under a), b) and d) when
+   working for them
+(each an &quot;eligible user&quot;).
+
+3. Scope of the license
+The licensor grants eligible users a non-exclusive, free, perpetual and worldwide license to
+install and use the software on any number of their own devices and, for this purpose, to copy
+and distribute it unchanged within their organisation.
+
+4. Restrictions
+You may not:
+a) sell, rent or provide the software for a fee; an IT service provider may use it while working
+   for an eligible user but may not charge for the software itself,
+b) modify the software or remove its signature, author information or this agreement,
+c) decompile the software or extract its source code, except where the law expressly allows it,
+d) publish copies of the software outside the official source; link to it instead.
+
+5. Other use
+Commercial use (for example managing company computers or a paid service for parties other
+than eligible users) requires a separate agreement with the licensor.
+
+6. Data
+The software sends no data about the computer or its users. At startup it downloads the
+latest.json file from the official source to check whether a new version is available. The
+diagnostics ZIP created by the software contains personal data (user names and UPNs, device name,
+software list). The user, as the controller under the GDPR, is responsible for storing and
+sharing it.
+
+7. No warranty
+The software is provided &quot;as is&quot;, without warranty of any kind. To the extent permitted by law,
+the licensor is not liable for any damage arising from its use. Actions that change the state of
+the computer (sync, restarting the Intune Management Extension service) are run by the user at
+their own risk.
+
+8. Updates and changes to the agreement
+The licensor may release new versions of the software and of this agreement. Each version of the
+software is covered by the version of the agreement supplied with it.
+
+9. Termination
+If the agreement is breached, the license ends and the user must remove the software.
+
+10. Governing law
+This agreement is governed by the law of the Slovak Republic, in particular Act No. 185/2015 Coll.
+(Copyright Act). By installing or using the software the user accepts this agreement.
+</code></pre>
+
+<h2>What's new in 1.2.0</h2>
+<div class="card notes"><ul>
+<li><strong>New WPF look</strong> based on the graphic design (<code>docs/gui-navrh</code>): SkolskyIT.guru logo, <strong>light and dark
+theme</strong> (defaults to Windows, ☀/☾ switch in the top right corner, applied instantly without a restart), five status cards (device status,
+MDM/Entra, IME service, last sync, detected issues) and a <em>Current activity</em> strip. The <em>Restart IME service</em> button is always
+in the action bar, the log folder is in the <em>More actions</em> menu. When run as a script, the console
+window is hidden. Win32 apps and remediations have filters with
+counts (All / Installed / Errors …). Event details can be copied and collapsed.
+The dark theme now also covers drop-downs, text boxes and scroll bars; the live view shows up to
+4,000 events without slowing down.</li>
+<li><strong>Help</strong> (? button or F1) – offline: log view, status meanings, shortcuts, FAQ.
+Keys F5 (refresh), Ctrl+F (search), Ctrl+Tab (tabs).</li>
+<li><strong>Automatic updates.</strong> At startup the app checks GitHub for a newer version. If there is one,
+an <em>Update to X</em> button appears. The new version is downloaded, its size, SHA-256 and publisher
+signature are checked, it replaces the original file and the app restarts by itself.
+Manual check: the <em>Check for updates</em> link in the top right corner.</li>
+<li><strong>About</strong> window (ⓘ button in the top right corner): version, author, links to the tool page
+and the SkolskyIT.guru portal, and the full license agreement.</li>
+<li><strong>License agreement</strong> for free use by schools, individuals and non-profits
+(<code>LICENSE.sk.txt</code>, <code>LICENSE.en.txt</code>). It must be accepted on first start.</li>
+<li>The default <strong>History</strong> range is now 1 hour (was 24 hours), so the window loads faster.
+A range you have already chosen is kept.</li>
 </ul>
 </div>
-<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.0">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
 <a class="back" href="../en.html">← All tools</a>
 
 </div></main>
