@@ -3,24 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Intune Monitor 1.1.0 – N&#225;stroje SkolskyIT.guru</title>
+<meta name="color-scheme" content="dark">
+<title>Intune Monitor 1.1.0 | Nástroje | Školský IT Guru</title>
+<meta name="description" content="Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cal-sans-latin.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<header class="site"><div class="wrap">
-<a class="brand" href="../index.html">N&#225;stroje SkolskyIT.guru</a>
-<nav class="lang"><a href="./" class="on">Slovensky</a><a href="en.html">English</a></nav>
+<header class="site-header"><div class="container">
+<a class="brand" href="https://web.skolskyit.guru/" title="Školský IT Guru"><img src="../assets/logo.png" alt="Školský IT Guru" width="190" height="64"></a>
+<nav class="menu"><a href="https://web.skolskyit.guru/">Domov</a><a href="https://web.skolskyit.guru/clanky">Články</a><a href="https://web.skolskyit.guru/navody">Návody</a><a class="on" href="../index.html">Nástroje</a><a href="https://web.skolskyit.guru/powershell">PowerShell</a><a href="https://web.skolskyit.guru/o-autorovi">O autorovi</a><a href="https://web.skolskyit.guru/kontakt">Kontakt</a></nav>
+<nav class="lang"><a href="./" class="on">SK</a><a href="en.html">EN</a></nav>
 </div></header>
-<main><div class="wrap">
-<p><a href="../index.html">← Všetky n&#225;stroje</a></p>
-<h1>Intune Monitor <span class="badge">1.1.0</span></h1>
-<p class="lead">Živ&#233; sledovanie toho, čo Intune rob&#237; na poč&#237;tači, a zber diagnostiky do ZIP.</p>
-<div class="card"><div class="download">
-<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe">Stiahnuť SITGIntuneMonitor.exe</a>
-<div class="meta"><b>Verzia</b> 1.1.0 · <b>Vydan&#233;</b> 26. 12. 2026 · <b>Veľkosť</b> 120 KB</div>
+<section class="hero"><div class="container">
+<h1>Intune Monitor</h1>
+<span class="plaque">Intune · Verzia 1.1.0</span>
+<p>Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.</p>
+<div class="actions">
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Stiahnuť SITGIntuneMonitor.exe</a>
+<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0">Vydanie na GitHube</a>
 </div>
-<p class="meta"><b>Požiadavky:</b> Windows 10/11 zap&#237;san&#253; v Intune. Pr&#225;va spr&#225;vcu (aplik&#225;cia si ich vyžiada; bez nich bež&#237; v obmedzenom režime).</p>
-<div class="hash">SHA-256: 95de565be34392b87f62fc7a1b7fa798cd6b5f0e7e546d7c46eb9a363812c797</div></div>
+</div></section>
+<main><div class="container narrow">
+<div class="card">
+<div class="facts" style="margin-top:0">
+<div><span class="label">Verzia</span><span class="value">1.1.0</span></div>
+<div><span class="label">Vydané</span><span class="value">26. 12. 2026</span></div>
+<div><span class="label">Veľkosť</span><span class="value">120 KB</span></div>
+<div><span class="label">Stiahnuť</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe">SITGIntuneMonitor.exe</a></span></div>
+</div>
+<p class="req"><strong>Požiadavky:</strong> Windows 10/11 zapísaný v Intune. Práva správcu (aplikácia si ich vyžiada; bez nich beží v obmedzenom režime).</p>
+<div class="hash">SHA-256: 95de565be34392b87f62fc7a1b7fa798cd6b5f0e7e546d7c46eb9a363812c797</div>
+</div>
 <p>Intune Monitor ukazuje naživo, čo Intune práve robí na počítači: synchronizáciu s Intune, inštaláciu
 Win32 aplikácií, remediácie a skripty. Pri problémoch vie jedným tlačidlom zbaliť všetky podklady
 na ladenie do ZIP.</p>
@@ -76,9 +92,13 @@ certifikáty, winget a ďalšie podklady na ladenie. Rýchly alebo plný zber, r
 </li>
 </ul>
 </div>
-<p class="meta"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+<a class="back" href="../index.html">← Všetky nástroje</a>
 
 </div></main>
-<footer><div class="wrap">S&#250;bory s&#250; podp&#237;san&#233; certifik&#225;tom <b>Mgr. Michal Lenhart - IT services</b> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">github.com/SKLenySK/SkolskyIT.guru.Tools</a> · <a href="https://skolskyit.guru">skolskyit.guru</a></div></footer>
+<footer class="site-footer"><div class="container">
+<p>© 2026 Školský IT Guru · Súbory sú podpísané certifikátom <strong>Mgr. Michal Lenhart - IT services</strong></p>
+<p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
+</div></footer>
 </body>
 </html>
