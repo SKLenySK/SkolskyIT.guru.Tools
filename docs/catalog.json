@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T18:26:09Z",
+  "generated": "2026-12-26T18:26:53Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
   "tools": [
     {
       "id": "intunemonitor",
       "name": "Intune Monitor",
       "summary": {
-        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.",
-        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP."
+        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.",
+        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP."
       },
       "category": "Intune",
       "status": "stable",
