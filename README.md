@@ -8,7 +8,7 @@ Free tools for managing Windows computers and Microsoft Intune.
 <!-- TOOLS:START -->
 | Nástroj / Tool | Verzia | Stiahnuť / Download | Popis |
 |---|---|---|---|
-| [Intune Monitor](https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/) | 1.2.1 | [SITGIntuneMonitor.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe) | Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP. |
+| [Intune Monitor](https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/) | 1.2.2 | [SITGIntuneMonitor.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe) | Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP. |
 <!-- TOOLS:END -->
 
 Všetky súbory sú podpísané certifikátom **Mgr. Michal Lenhart - IT services**. Pri každom vydaní je

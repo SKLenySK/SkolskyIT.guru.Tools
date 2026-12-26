@@ -1,10 +1,10 @@
 {
   "id": "intunemonitor",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/",
-  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe",
-  "exe_sha256": "92a491f3e1358392eae87716516cfb0f577b1d243b821bdacce90d1c9ea421c8",
-  "exe_size": 225072,
+  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe",
+  "exe_sha256": "b7fdeca80dd167e71509c48dd5bbd72c88af9ab1406ed1e792092b371c96d3a0",
+  "exe_size": 309552,
   "released": "2026-12-26",
-  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.1"
+  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.2"
 }

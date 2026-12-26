@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T20:40:12Z",
+  "generated": "2026-12-26T21:33:19Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
   "tools": [
     {
@@ -12,17 +12,17 @@
       },
       "category": "Intune",
       "status": "stable",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "released": "2026-12-26",
-      "tag": "intunemonitor/v1.2.1",
+      "tag": "intunemonitor/v1.2.2",
       "exe_name": "SITGIntuneMonitor.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe",
-      "exe_sha256": "92a491f3e1358392eae87716516cfb0f577b1d243b821bdacce90d1c9ea421c8",
-      "exe_size": 225072,
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe",
+      "exe_sha256": "b7fdeca80dd167e71509c48dd5bbd72c88af9ab1406ed1e792092b371c96d3a0",
+      "exe_size": 309552,
       "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.1",
-      "notes": "- Oprava testu aktualizácie: voľba `-FakeVersion` sa zachová aj pri automatickom spustení ako\n  správca a správa o dostupnej verzii uvádza testovanú verziu.",
-      "notes_en": "- Update test fix: the `-FakeVersion` option is kept when the app restarts as administrator, and\n  the update message shows the tested version."
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.2",
+      "notes": "- **Úvodná obrazovka (splash)** pri štarte: logo SkolskyIT.guru Intune Monitor, verzia a priebežne\n  to, čo sa práve načítava. Zavrie sa po úvodnom načítaní (najskôr po 6 s).",
+      "notes_en": "- **Splash screen** at startup: SkolskyIT.guru Intune Monitor artwork, the version and what is\n  being loaded right now. It closes after the initial load (after 6 s at the earliest)."
     }
   ]
 }
