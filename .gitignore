@@ -1,0 +1,5 @@
+*.exe
+*.zip
+.secrets/
+work/
+CLAUDE.md
