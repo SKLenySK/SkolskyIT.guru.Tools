@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intune Monitor 1.1.0 – SkolskyIT.guru tools</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../en.html">SkolskyIT.guru tools</a>
+<nav class="lang"><a href="./">Slovensky</a><a href="en.html" class="on">English</a></nav>
+</div></header>
+<main><div class="wrap">
+<p><a href="../en.html">← All tools</a></p>
+<h1>Intune Monitor <span class="badge">1.1.0</span></h1>
+<p class="lead">Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.</p>
+<div class="card"><div class="download">
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe">Download SITGIntuneMonitor.exe</a>
+<div class="meta"><b>Version</b> 1.1.0 · <b>Released</b> 26 December 2026 · <b>Size</b> 120 KB</div>
+</div>
+<p class="meta"><b>Requirements:</b> Windows 10/11 enrolled in Intune. Administrator rights (the app asks for them; without them it runs in limited mode).</p>
+<div class="hash">SHA-256: 95de565be34392b87f62fc7a1b7fa798cd6b5f0e7e546d7c46eb9a363812c797</div></div>
+<p>Intune Monitor shows live what Intune is doing on a computer right now: MDM sync, Win32 app
+installations, remediations and scripts. When something goes wrong, one button collects everything
+needed for troubleshooting into a ZIP.</p>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Live view</strong> – merged Intune Management Extension logs, MDM event logs and the processes that
+IME has just started. Important events are summarized in plain language, for example
+&quot;Remediation X: running remediation script&quot; or &quot;Apps to install: …&quot;. Filter by area, search,
+hide noise and choose how far back to load history (1 hour up to everything available).</li>
+<li><strong>Overview</strong> – Entra ID and Intune enrollment, last and next sync, IME service, pending reboot,
+what is running right now.</li>
+<li><strong>Win32 apps</strong> – assignment, installation state, enforcement and error code.</li>
+<li><strong>Remediations and scripts</strong> – last run, result and output of detection and remediation.</li>
+<li><strong>Buttons</strong> – Intune sync, app check-in, IME service restart.</li>
+<li><strong>Collect diagnostics (ZIP)</strong> – IME logs, events, registry, MdmDiagnosticsTool, dsregcmd, network,
+certificates, winget and more. Quick collection takes under a minute, full 2–5 minutes.</li>
+<li><strong>Slovak and English</strong> – language switch in the top right corner.</li>
+</ul>
+<h2 id="running-it">Running it</h2>
+<p>Download <code>SITGIntuneMonitor.exe</code> and run it. No installation is needed. The app asks for
+administrator rights because Intune logs and registry are readable by administrators only.</p>
+<p>The file is signed with the <em>Mgr. Michal Lenhart – IT services</em> certificate. Until a new file builds
+reputation, Windows SmartScreen may show a warning – check the publisher and choose
+<em>More info → Run anyway</em>.</p>
+<h2 id="privacy">Privacy</h2>
+<p>The app sends nothing anywhere; everything stays on the computer. The diagnostics ZIP contains the
+device name, user names, UPNs, the tenant ID and the installed software list – send it only to the
+administrator who manages the device.</p>
+
+<h2>What&#39;s new in 1.1.0</h2>
+<div class="card notes"><p>First public release.</p>
+<ul>
+<li><strong>Slovak and English</strong> with a language switch in the window header. Defaults to the Windows
+language and remembers the choice. The diagnostics ZIP is created in the selected language too
+(README, file names, overviews). Command-line parameter <code>-Lang sk|en</code>.</li>
+<li>Live view of what Intune is doing on the computer: Intune Management Extension logs, MDM events,
+processes started by IME, and plain-language summaries (sync, Win32 apps, remediations, scripts).</li>
+<li><strong>History</strong> option: 1 h, 6 h, 24 h, 3 days, 7 days or everything available. Loads in the
+background, the window is ready immediately.</li>
+<li>Device overview (Entra/MDM enrollment, IME service, pending reboot), Win32 app state,
+remediations and scripts.</li>
+<li>Buttons: Intune sync, app check-in, IME service restart.</li>
+<li><strong>Collect diagnostics (ZIP)</strong>: IME logs, events, registry, MdmDiagnosticsTool, dsregcmd, network,
+certificates, winget and more. Quick or full collection, range follows the history setting.</li>
+<li>Runs as administrator (asks for elevation); limited mode without admin rights.</li>
+</ul>
+</div>
+<p class="meta"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+
+</div></main>
+<footer><div class="wrap">Files are signed with the certificate <b>Mgr. Michal Lenhart - IT services</b> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">github.com/SKLenySK/SkolskyIT.guru.Tools</a> · <a href="https://skolskyit.guru">skolskyit.guru</a></div></footer>
+</body>
+</html>

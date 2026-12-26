@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intune Monitor 1.1.0 – N&#225;stroje SkolskyIT.guru</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">N&#225;stroje SkolskyIT.guru</a>
+<nav class="lang"><a href="./" class="on">Slovensky</a><a href="en.html">English</a></nav>
+</div></header>
+<main><div class="wrap">
+<p><a href="../index.html">← Všetky n&#225;stroje</a></p>
+<h1>Intune Monitor <span class="badge">1.1.0</span></h1>
+<p class="lead">Živ&#233; sledovanie toho, čo Intune rob&#237; na poč&#237;tači, a zber diagnostiky do ZIP.</p>
+<div class="card"><div class="download">
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe">Stiahnuť SITGIntuneMonitor.exe</a>
+<div class="meta"><b>Verzia</b> 1.1.0 · <b>Vydan&#233;</b> 26. 12. 2026 · <b>Veľkosť</b> 120 KB</div>
+</div>
+<p class="meta"><b>Požiadavky:</b> Windows 10/11 zap&#237;san&#253; v Intune. Pr&#225;va spr&#225;vcu (aplik&#225;cia si ich vyžiada; bez nich bež&#237; v obmedzenom režime).</p>
+<div class="hash">SHA-256: 95de565be34392b87f62fc7a1b7fa798cd6b5f0e7e546d7c46eb9a363812c797</div></div>
+<p>Intune Monitor ukazuje naživo, čo Intune práve robí na počítači: synchronizáciu s Intune, inštaláciu
+Win32 aplikácií, remediácie a skripty. Pri problémoch vie jedným tlačidlom zbaliť všetky podklady
+na ladenie do ZIP.</p>
+<h2 id="co-vie">Čo vie</h2>
+<ul>
+<li><strong>Živý priebeh</strong> – zlúčené logy Intune Management Extension, denníky udalostí MDM a procesy, ktoré
+služba IME práve spustila. Dôležité udalosti sú zhrnuté zrozumiteľne, napríklad „Remediácia X:
+spúšťa sa nápravný skript“ alebo „Aplikácie na inštaláciu: …“. Filtre podľa oblasti, hľadanie,
+skrytie šumu a voľba, ako ďaleko do histórie načítať (1 hodina až všetko dostupné).</li>
+<li><strong>Prehľad</strong> – registrácia v Entra ID a Intune, posledná a ďalšia synchronizácia, služba IME,
+čakajúci reštart, čo práve beží.</li>
+<li><strong>Win32 aplikácie</strong> – priradenie, stav inštalácie, vynútenie a kód chyby.</li>
+<li><strong>Remediácie a skripty</strong> – posledný beh, výsledok a výstup detekcie aj nápravy.</li>
+<li><strong>Tlačidlá</strong> – synchronizácia s Intune, kontrola aplikácií, reštart služby IME.</li>
+<li><strong>Zbaliť diagnostiku (ZIP)</strong> – logy IME, udalosti, registre, MdmDiagnosticsTool, dsregcmd, sieť,
+certifikáty, winget a ďalšie. Rýchly zber trvá do minúty, plný 2–5 minút.</li>
+<li><strong>Slovenčina a angličtina</strong> – prepínač jazyka vpravo hore.</li>
+</ul>
+<h2 id="spustenie">Spustenie</h2>
+<p>Stiahnite <code>SITGIntuneMonitor.exe</code> a spustite ho. Inštalácia nie je potrebná. Aplikácia si vyžiada
+práva správcu, lebo logy a registre Intune sú čitateľné len pre správcov.</p>
+<p>Súbor je podpísaný certifikátom <em>Mgr. Michal Lenhart – IT services</em>. Kým nový súbor nezíska
+reputáciu, Windows SmartScreen môže zobraziť upozornenie – overte vydavateľa a zvoľte
+<em>Ďalšie informácie → Spustiť aj tak</em>.</p>
+<h2 id="sukromie">Súkromie</h2>
+<p>Aplikácia nič neodosiela, všetko zostáva na počítači. Diagnostický ZIP obsahuje názov zariadenia,
+mená používateľov, UPN, ID tenantu a zoznam nainštalovaného softvéru – posielajte ho len správcovi,
+ktorý zariadenie spravuje.</p>
+
+<h2>Novinky vo verzii 1.1.0</h2>
+<div class="card notes"><p>Prvé verejné vydanie.</p>
+<ul>
+<li><p><strong>Slovenčina a angličtina</strong> s prepínačom jazyka v hlavičke okna. Predvolene podľa jazyka
+Windows, voľba sa pamätá. V zvolenom jazyku je aj obsah diagnostického ZIP (README, názvy
+súborov, prehľady). Parameter <code>-Lang sk|en</code>.</p>
+</li>
+<li><p>Živé sledovanie toho, čo Intune robí na počítači: logy Intune Management Extension,
+udalosti MDM, procesy, ktoré IME práve spúšťa, a súhrny v slovenčine
+(synchronizácia, Win32 aplikácie, remediácie, skripty).</p>
+</li>
+<li><p>Voľba <strong>História</strong>: 1 h, 6 h, 24 h, 3 dni, 7 dní alebo všetko dostupné. Načítava sa na pozadí,
+okno je pripravené hneď.</p>
+</li>
+<li><p>Prehľad zariadenia (Entra/MDM registrácia, služba IME, čakajúci reštart), stav Win32 aplikácií,
+remediácií a skriptov.</p>
+</li>
+<li><p>Tlačidlá: synchronizácia s Intune, kontrola aplikácií, reštart služby IME.</p>
+</li>
+<li><p><strong>Zbaliť diagnostiku (ZIP)</strong>: logy IME, udalosti, registre, MdmDiagnosticsTool, dsregcmd, sieť,
+certifikáty, winget a ďalšie podklady na ladenie. Rýchly alebo plný zber, rozsah podľa histórie.</p>
+</li>
+<li><p>Spustenie ako správca (automatické zvýšenie práv), obmedzený režim bez práv správcu.</p>
+</li>
+</ul>
+</div>
+<p class="meta"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+
+</div></main>
+<footer><div class="wrap">S&#250;bory s&#250; podp&#237;san&#233; certifik&#225;tom <b>Mgr. Michal Lenhart - IT services</b> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">github.com/SKLenySK/SkolskyIT.guru.Tools</a> · <a href="https://skolskyit.guru">skolskyit.guru</a></div></footer>
+</body>
+</html>

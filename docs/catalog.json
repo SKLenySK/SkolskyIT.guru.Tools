@@ -1,6 +1,28 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T17:38:22Z",
+  "generated": "2026-12-26T17:43:32Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
-  "tools": []
+  "tools": [
+    {
+      "id": "intunemonitor",
+      "name": "Intune Monitor",
+      "summary": {
+        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.",
+        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP."
+      },
+      "category": "Intune",
+      "status": "stable",
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "tag": "intunemonitor/v1.1.0",
+      "exe_name": "SITGIntuneMonitor.exe",
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.1.0/SITGIntuneMonitor.exe",
+      "exe_sha256": "95de565be34392b87f62fc7a1b7fa798cd6b5f0e7e546d7c46eb9a363812c797",
+      "exe_size": 122672,
+      "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/",
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.1.0",
+      "notes": "Prvé verejné vydanie.\n\n- **Slovenčina a angličtina** s prepínačom jazyka v hlavičke okna. Predvolene podľa jazyka\n  Windows, voľba sa pamätá. V zvolenom jazyku je aj obsah diagnostického ZIP (README, názvy\n  súborov, prehľady). Parameter `-Lang sk|en`.\n\n- Živé sledovanie toho, čo Intune robí na počítači: logy Intune Management Extension,\n  udalosti MDM, procesy, ktoré IME práve spúšťa, a súhrny v slovenčine\n  (synchronizácia, Win32 aplikácie, remediácie, skripty).\n- Voľba **História**: 1 h, 6 h, 24 h, 3 dni, 7 dní alebo všetko dostupné. Načítava sa na pozadí,\n  okno je pripravené hneď.\n- Prehľad zariadenia (Entra/MDM registrácia, služba IME, čakajúci reštart), stav Win32 aplikácií,\n  remediácií a skriptov.\n- Tlačidlá: synchronizácia s Intune, kontrola aplikácií, reštart služby IME.\n- **Zbaliť diagnostiku (ZIP)**: logy IME, udalosti, registre, MdmDiagnosticsTool, dsregcmd, sieť,\n  certifikáty, winget a ďalšie podklady na ladenie. Rýchly alebo plný zber, rozsah podľa histórie.\n- Spustenie ako správca (automatické zvýšenie práv), obmedzený režim bez práv správcu.",
+      "notes_en": "First public release.\n\n- **Slovak and English** with a language switch in the window header. Defaults to the Windows\n  language and remembers the choice. The diagnostics ZIP is created in the selected language too\n  (README, file names, overviews). Command-line parameter `-Lang sk|en`.\n- Live view of what Intune is doing on the computer: Intune Management Extension logs, MDM events,\n  processes started by IME, and plain-language summaries (sync, Win32 apps, remediations, scripts).\n- **History** option: 1 h, 6 h, 24 h, 3 days, 7 days or everything available. Loads in the\n  background, the window is ready immediately.\n- Device overview (Entra/MDM enrollment, IME service, pending reboot), Win32 app state,\n  remediations and scripts.\n- Buttons: Intune sync, app check-in, IME service restart.\n- **Collect diagnostics (ZIP)**: IME logs, events, registry, MdmDiagnosticsTool, dsregcmd, network,\n  certificates, winget and more. Quick or full collection, range follows the history setting.\n- Runs as administrator (asks for elevation); limited mode without admin rights."
+    }
+  ]
 }
