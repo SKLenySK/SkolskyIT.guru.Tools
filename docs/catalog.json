@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T20:29:26Z",
+  "generated": "2026-12-26T20:40:12Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
   "tools": [
     {
@@ -12,17 +12,17 @@
       },
       "category": "Intune",
       "status": "stable",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "released": "2026-12-26",
-      "tag": "intunemonitor/v1.2.0",
+      "tag": "intunemonitor/v1.2.1",
       "exe_name": "SITGIntuneMonitor.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.0/SITGIntuneMonitor.exe",
-      "exe_sha256": "d86a235213f3746c02cd2ff128d409bd8ad6487ebd08314c73a448fd47e8fa2e",
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe",
+      "exe_sha256": "92a491f3e1358392eae87716516cfb0f577b1d243b821bdacce90d1c9ea421c8",
       "exe_size": 225072,
       "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.0",
-      "notes": "- **Nový vzhľad vo WPF** podľa grafického návrhu (`docs/gui-navrh`): logo SkolskyIT.guru, **svetlý a tmavý\n  motív** (predvolene podľa Windows, prepínač ☀/☾ vpravo hore, prepne sa hneď bez reštartu), päť stavových kariet (stav zariadenia,\n  MDM/Entra, služba IME, posledná synchronizácia, zistené problémy) a pás *Práve sa deje*.\n  Tlačidlo *Reštartovať službu IME* je stále v paneli akcií, priečinok logov v ponuke *Ďalšie akcie*.\n  Pri spustení ako skript sa okno konzoly skryje. Win32 aplikácie a remediácie majú\n  filtre s počtami (Všetky / Nainštalované / Chyby …). Detail záznamu sa dá kopírovať a zbaliť.\n  Tmavý motív má tmavé aj výberové polia, textové polia a posuvníky; živý priebeh zobrazí až 4 000\n  záznamov bez spomalenia.\n- **Pomocník** (tlačidlo ? alebo F1) – offline: zobrazenie logu, význam stavov, skratky, otázky.\n  Klávesy F5 (obnoviť), Ctrl+F (hľadať), Ctrl+Tab (karty).\n- **Automatické aktualizácie.** Pri štarte sa aplikácia pozrie, či je na GitHube novšia verzia.\n  Ak áno, zobrazí tlačidlo *Aktualizovať na X*. Nová verzia sa stiahne, overí sa jej veľkosť,\n  SHA-256 a podpis vydavateľa a nahradí pôvodný súbor; aplikácia sa sama spustí znova.\n  Ručne: odkaz *Skontrolovať aktualizácie* vpravo hore.\n- Okno **O aplikácii** (tlačidlo ⓘ vpravo hore): verzia, autor, odkaz na stránku nástroja\n  a portál SkolskyIT.guru a celé znenie licenčnej zmluvy.\n- **Licenčná zmluva** pre bezplatné použitie v školách, jednotlivcami a neziskovými organizáciami\n  (`LICENSE.sk.txt`, `LICENSE.en.txt`). Pri prvom spustení ju treba odsúhlasiť.\n- Predvolený rozsah **Histórie** je 1 hodina (namiesto 24 h) – okno sa načíta rýchlejšie.\n  Ak si už rozsah zmenil, platí tvoja uložená voľba.",
-      "notes_en": "- **New WPF look** based on the graphic design (`docs/gui-navrh`): SkolskyIT.guru logo, **light and dark\n  theme** (defaults to Windows, ☀/☾ switch in the top right corner, applied instantly without a restart), five status cards (device status,\n  MDM/Entra, IME service, last sync, detected issues) and a *Current activity* strip. The *Restart IME service* button is always\n  in the action bar, the log folder is in the *More actions* menu. When run as a script, the console\n  window is hidden. Win32 apps and remediations have filters with\n  counts (All / Installed / Errors …). Event details can be copied and collapsed.\n  The dark theme now also covers drop-downs, text boxes and scroll bars; the live view shows up to\n  4,000 events without slowing down.\n- **Help** (? button or F1) – offline: log view, status meanings, shortcuts, FAQ.\n  Keys F5 (refresh), Ctrl+F (search), Ctrl+Tab (tabs).\n- **Automatic updates.** At startup the app checks GitHub for a newer version. If there is one,\n  an *Update to X* button appears. The new version is downloaded, its size, SHA-256 and publisher\n  signature are checked, it replaces the original file and the app restarts by itself.\n  Manual check: the *Check for updates* link in the top right corner.\n- **About** window (ⓘ button in the top right corner): version, author, links to the tool page\n  and the SkolskyIT.guru portal, and the full license agreement.\n- **License agreement** for free use by schools, individuals and non-profits\n  (`LICENSE.sk.txt`, `LICENSE.en.txt`). It must be accepted on first start.\n- The default **History** range is now 1 hour (was 24 hours), so the window loads faster.\n  A range you have already chosen is kept."
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.1",
+      "notes": "- Oprava testu aktualizácie: voľba `-FakeVersion` sa zachová aj pri automatickom spustení ako\n  správca a správa o dostupnej verzii uvádza testovanú verziu.",
+      "notes_en": "- Update test fix: the `-FakeVersion` option is kept when the app restarts as administrator, and\n  the update message shows the tested version."
     }
   ]
 }

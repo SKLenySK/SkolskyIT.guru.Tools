@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Intune Monitor 1.2.0 | Tools | Školský IT Guru</title>
+<title>Intune Monitor 1.2.1 | Tools | Školský IT Guru</title>
 <meta name="description" content="Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cal-sans-latin.woff2">
@@ -19,23 +19,23 @@
 </div></header>
 <section class="hero"><div class="container">
 <h1>Intune Monitor</h1>
-<span class="plaque">Intune · Version 1.2.0</span>
+<span class="plaque">Intune · Version 1.2.1</span>
 <p>Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.</p>
 <div class="actions">
-<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.0/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download SITGIntuneMonitor.exe</a>
-<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.0">Release on GitHub</a>
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download SITGIntuneMonitor.exe</a>
+<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.1">Release on GitHub</a>
 </div>
 </div></section>
 <main><div class="container narrow">
 <div class="card">
 <div class="facts" style="margin-top:0">
-<div><span class="label">Version</span><span class="value">1.2.0</span></div>
+<div><span class="label">Version</span><span class="value">1.2.1</span></div>
 <div><span class="label">Released</span><span class="value">26 December 2026</span></div>
 <div><span class="label">Size</span><span class="value">220 KB</span></div>
-<div><span class="label">Download</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.0/SITGIntuneMonitor.exe">SITGIntuneMonitor.exe</a></span></div>
+<div><span class="label">Download</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe">SITGIntuneMonitor.exe</a></span></div>
 </div>
 <p class="req"><strong>Requirements:</strong> Windows 10/11 enrolled in Intune. Administrator rights (the app asks for them; without them it runs in limited mode).</p>
-<div class="hash">SHA-256: d86a235213f3746c02cd2ff128d409bd8ad6487ebd08314c73a448fd47e8fa2e</div>
+<div class="hash">SHA-256: 92a491f3e1358392eae87716516cfb0f577b1d243b821bdacce90d1c9ea421c8</div>
 </div>
 <p>Intune Monitor shows live what Intune is doing on a computer right now: MDM sync, Win32 app
 installations, remediations and scripts. When something goes wrong, one button collects everything
@@ -135,31 +135,13 @@ This agreement is governed by the law of the Slovak Republic, in particular Act 
 (Copyright Act). By installing or using the software the user accepts this agreement.
 </code></pre>
 
-<h2>What's new in 1.2.0</h2>
+<h2>What's new in 1.2.1</h2>
 <div class="card notes"><ul>
-<li><strong>New WPF look</strong> based on the graphic design (<code>docs/gui-navrh</code>): SkolskyIT.guru logo, <strong>light and dark
-theme</strong> (defaults to Windows, ☀/☾ switch in the top right corner, applied instantly without a restart), five status cards (device status,
-MDM/Entra, IME service, last sync, detected issues) and a <em>Current activity</em> strip. The <em>Restart IME service</em> button is always
-in the action bar, the log folder is in the <em>More actions</em> menu. When run as a script, the console
-window is hidden. Win32 apps and remediations have filters with
-counts (All / Installed / Errors …). Event details can be copied and collapsed.
-The dark theme now also covers drop-downs, text boxes and scroll bars; the live view shows up to
-4,000 events without slowing down.</li>
-<li><strong>Help</strong> (? button or F1) – offline: log view, status meanings, shortcuts, FAQ.
-Keys F5 (refresh), Ctrl+F (search), Ctrl+Tab (tabs).</li>
-<li><strong>Automatic updates.</strong> At startup the app checks GitHub for a newer version. If there is one,
-an <em>Update to X</em> button appears. The new version is downloaded, its size, SHA-256 and publisher
-signature are checked, it replaces the original file and the app restarts by itself.
-Manual check: the <em>Check for updates</em> link in the top right corner.</li>
-<li><strong>About</strong> window (ⓘ button in the top right corner): version, author, links to the tool page
-and the SkolskyIT.guru portal, and the full license agreement.</li>
-<li><strong>License agreement</strong> for free use by schools, individuals and non-profits
-(<code>LICENSE.sk.txt</code>, <code>LICENSE.en.txt</code>). It must be accepted on first start.</li>
-<li>The default <strong>History</strong> range is now 1 hour (was 24 hours), so the window loads faster.
-A range you have already chosen is kept.</li>
+<li>Update test fix: the <code>-FakeVersion</code> option is kept when the app restarts as administrator, and
+the update message shows the tested version.</li>
 </ul>
 </div>
-<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.0">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.1">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
 <a class="back" href="../en.html">← All tools</a>
 
 </div></main>

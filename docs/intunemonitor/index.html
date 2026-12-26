@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Intune Monitor 1.2.0 | Nástroje | Školský IT Guru</title>
+<title>Intune Monitor 1.2.1 | Nástroje | Školský IT Guru</title>
 <meta name="description" content="Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cal-sans-latin.woff2">
@@ -19,23 +19,23 @@
 </div></header>
 <section class="hero"><div class="container">
 <h1>Intune Monitor</h1>
-<span class="plaque">Intune · Verzia 1.2.0</span>
+<span class="plaque">Intune · Verzia 1.2.1</span>
 <p>Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.</p>
 <div class="actions">
-<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.0/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Stiahnuť SITGIntuneMonitor.exe</a>
-<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.0">Vydanie na GitHube</a>
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Stiahnuť SITGIntuneMonitor.exe</a>
+<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.1">Vydanie na GitHube</a>
 </div>
 </div></section>
 <main><div class="container narrow">
 <div class="card">
 <div class="facts" style="margin-top:0">
-<div><span class="label">Verzia</span><span class="value">1.2.0</span></div>
+<div><span class="label">Verzia</span><span class="value">1.2.1</span></div>
 <div><span class="label">Vydané</span><span class="value">26. 12. 2026</span></div>
 <div><span class="label">Veľkosť</span><span class="value">220 KB</span></div>
-<div><span class="label">Stiahnuť</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.0/SITGIntuneMonitor.exe">SITGIntuneMonitor.exe</a></span></div>
+<div><span class="label">Stiahnuť</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.1/SITGIntuneMonitor.exe">SITGIntuneMonitor.exe</a></span></div>
 </div>
 <p class="req"><strong>Požiadavky:</strong> Windows 10/11 zapísaný v Intune. Práva správcu (aplikácia si ich vyžiada; bez nich beží v obmedzenom režime).</p>
-<div class="hash">SHA-256: d86a235213f3746c02cd2ff128d409bd8ad6487ebd08314c73a448fd47e8fa2e</div>
+<div class="hash">SHA-256: 92a491f3e1358392eae87716516cfb0f577b1d243b821bdacce90d1c9ea421c8</div>
 </div>
 <p>Intune Monitor ukazuje naživo, čo Intune práve robí na počítači: synchronizáciu s Intune, inštaláciu
 Win32 aplikácií, remediácie a skripty. Pri problémoch vie jedným tlačidlom zbaliť všetky podklady
@@ -135,31 +135,13 @@ Zmluva sa riadi právom Slovenskej republiky, najmä zákonom č. 185/2015 Z. z.
 Inštaláciou alebo používaním softvéru používateľ vyjadruje súhlas s touto zmluvou.
 </code></pre>
 
-<h2>Novinky vo verzii 1.2.0</h2>
+<h2>Novinky vo verzii 1.2.1</h2>
 <div class="card notes"><ul>
-<li><strong>Nový vzhľad vo WPF</strong> podľa grafického návrhu (<code>docs/gui-navrh</code>): logo SkolskyIT.guru, <strong>svetlý a tmavý
-motív</strong> (predvolene podľa Windows, prepínač ☀/☾ vpravo hore, prepne sa hneď bez reštartu), päť stavových kariet (stav zariadenia,
-MDM/Entra, služba IME, posledná synchronizácia, zistené problémy) a pás <em>Práve sa deje</em>.
-Tlačidlo <em>Reštartovať službu IME</em> je stále v paneli akcií, priečinok logov v ponuke <em>Ďalšie akcie</em>.
-Pri spustení ako skript sa okno konzoly skryje. Win32 aplikácie a remediácie majú
-filtre s počtami (Všetky / Nainštalované / Chyby …). Detail záznamu sa dá kopírovať a zbaliť.
-Tmavý motív má tmavé aj výberové polia, textové polia a posuvníky; živý priebeh zobrazí až 4 000
-záznamov bez spomalenia.</li>
-<li><strong>Pomocník</strong> (tlačidlo ? alebo F1) – offline: zobrazenie logu, význam stavov, skratky, otázky.
-Klávesy F5 (obnoviť), Ctrl+F (hľadať), Ctrl+Tab (karty).</li>
-<li><strong>Automatické aktualizácie.</strong> Pri štarte sa aplikácia pozrie, či je na GitHube novšia verzia.
-Ak áno, zobrazí tlačidlo <em>Aktualizovať na X</em>. Nová verzia sa stiahne, overí sa jej veľkosť,
-SHA-256 a podpis vydavateľa a nahradí pôvodný súbor; aplikácia sa sama spustí znova.
-Ručne: odkaz <em>Skontrolovať aktualizácie</em> vpravo hore.</li>
-<li>Okno <strong>O aplikácii</strong> (tlačidlo ⓘ vpravo hore): verzia, autor, odkaz na stránku nástroja
-a portál SkolskyIT.guru a celé znenie licenčnej zmluvy.</li>
-<li><strong>Licenčná zmluva</strong> pre bezplatné použitie v školách, jednotlivcami a neziskovými organizáciami
-(<code>LICENSE.sk.txt</code>, <code>LICENSE.en.txt</code>). Pri prvom spustení ju treba odsúhlasiť.</li>
-<li>Predvolený rozsah <strong>Histórie</strong> je 1 hodina (namiesto 24 h) – okno sa načíta rýchlejšie.
-Ak si už rozsah zmenil, platí tvoja uložená voľba.</li>
+<li>Oprava testu aktualizácie: voľba <code>-FakeVersion</code> sa zachová aj pri automatickom spustení ako
+správca a správa o dostupnej verzii uvádza testovanú verziu.</li>
 </ul>
 </div>
-<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.0">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.1">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
 <a class="back" href="../index.html">← Všetky nástroje</a>
 
 </div></main>
