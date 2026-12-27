@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T13:36:50Z",
+  "generated": "2026-12-27T14:02:05Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
       "id": "intunemonitor",
       "name": "Intune Monitor",
       "summary": {
-        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.",
-        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP."
+        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.",
+        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP."
       },
       "category": "Intune",
       "status": "stable",
@@ -28,8 +28,8 @@
       "id": "printprovisioner",
       "name": "PrintProvisioner",
       "summary": {
-        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it.",
-        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá."
+        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá.",
+        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it."
       },
       "category": "Intune",
       "status": "stable",
@@ -49,8 +49,8 @@
       "id": "investigator",
       "name": "Investigator",
       "summary": {
-        "en": "Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package.",
-        "sk": "Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov."
+        "sk": "Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov.",
+        "en": "Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package."
       },
       "category": "Microsoft 365",
       "status": "stable",
@@ -65,6 +65,27 @@
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3",
       "notes": "- **Vyšetrenie podozrivého konta Microsoft 365** z jedného EXE súboru, bez inštalácie. Nástroj len číta.\n- **Zber** z Entra ID, prihlásení, auditu, Exchange Online a unified audit logu za posledných 1 až 180 dní.\n- **Vyhodnotenie** – verdikt, indikátory, časová os a odporúčané kroky.\n- **Balík dôkazov** – HTML report, surové dáta a ZIP so SHA-256.\n- **Slovenčina a angličtina**, svetlý a tmavý motív, skrytie osobných údajov v okne.",
       "notes_en": "- **Investigation of a suspicious Microsoft 365 account** from a single EXE file, no installation. Read-only.\n- **Collection** from Entra ID, sign-ins, audit, Exchange Online and the unified audit log for the last 1 to 180 days.\n- **Assessment** – verdict, indicators, timeline and recommended steps.\n- **Evidence package** – HTML report, raw data and a ZIP with SHA-256.\n- **Slovak and English**, light and dark theme, hiding of personal data in the window."
+    },
+    {
+      "id": "otpgenerator",
+      "name": "OTP Generator",
+      "summary": {
+        "sk": "Jednorazové kódy na dvojfaktorové prihlásenie priamo v počítači, v zašifrovanom trezore a bez cloudu.",
+        "en": "One-time codes for two-factor sign-in right on your computer, in an encrypted vault and without the cloud."
+      },
+      "category": "Windows",
+      "status": "stable",
+      "version": "1.3.2",
+      "released": "2026-12-27",
+      "tag": "otpgenerator/v1.3.2",
+      "exe_name": "SITGotp.exe",
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/otpgenerator/v1.3.2/SITGotp.exe",
+      "exe_sha256": "66a068ad0c2557fe4274079e6a6205b3573cbe43bca66d175f2fdd2170635fc3",
+      "exe_size": 579888,
+      "page_url": "https://tools.skolskyit.guru/otpgenerator/",
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/otpgenerator/v1.3.2",
+      "notes": "- **Úvodná obrazovka** je vždy navrchu, neschová sa za iné okná.",
+      "notes_en": "- The **splash screen** always stays on top and no longer hides behind other windows."
     }
   ]
 }

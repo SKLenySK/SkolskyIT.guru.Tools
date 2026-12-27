@@ -1,0 +1,10 @@
+{
+  "id": "otpgenerator",
+  "version": "1.3.2",
+  "url": "https://tools.skolskyit.guru/otpgenerator/",
+  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/otpgenerator/v1.3.2/SITGotp.exe",
+  "exe_sha256": "66a068ad0c2557fe4274079e6a6205b3573cbe43bca66d175f2fdd2170635fc3",
+  "exe_size": 579888,
+  "released": "2026-12-27",
+  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/otpgenerator/v1.3.2"
+}
