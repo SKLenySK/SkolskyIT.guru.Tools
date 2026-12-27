@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Investigator 1.0.4 | Nástroje | Školský IT Guru</title>
+<title>Investigator 1.0.8 | Nástroje | Školský IT Guru</title>
 <meta name="description" content="Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov.">
 <script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
 (function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
@@ -29,19 +29,19 @@
 <h1>Investigator</h1>
 <p class="sg-lead">Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov.</p>
 <div class="sg-row toolactions">
-<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.4/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť SITGinvestigator.exe</a>
-<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Vydanie na GitHube</a>
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.8/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť SITGinvestigator.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.8">Vydanie na GitHube</a>
 </div>
 </header>
-<section class="sg-card toolbox" aria-label="Verzia 1.0.4">
+<section class="sg-card toolbox" aria-label="Verzia 1.0.8">
 <dl class="sg-facts">
-<div><dt>Verzia</dt><dd>1.0.4</dd></div>
+<div><dt>Verzia</dt><dd>1.0.8</dd></div>
 <div><dt>Vydané</dt><dd>27. 12. 2026</dd></div>
-<div><dt>Veľkosť</dt><dd>1034 KB</dd></div>
+<div><dt>Veľkosť</dt><dd>1054 KB</dd></div>
 <div><dt>Podpis súboru</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
 <div><dt>Požiadavky</dt><dd>Windows 10/11 a účet správcu s rolami Global Reader a Security Reader. Práva správcu počítača netreba.</dd></div>
 </dl>
-<div class="sg-hash">SHA-256: 1d156ed67a79f391f857e46de44be1f8245529ba6ef881d1d68c40e03d645c91</div>
+<div class="sg-hash">SHA-256: 8ce3f42fff92e778e5f95b4221ae8b2a66268109f290c78cd87786fab9298544</div>
 </section>
 <article class="sg-prose">
 <p>Investigator pomáha správcovi Microsoft 365 zistiť, či niekto zneužil konto používateľa. Zadáte
@@ -57,7 +57,9 @@ a máte konkrétne podozrenie.</strong> Nie je určená na sledovanie ľudí. Ak
 pošty, sledovanie správ a unified audit log.</li>
 <li><strong>Vyhodnotenie</strong> – podozrivé IP adresy a krajiny, pravidlá, ktoré skrývajú alebo preposielajú poštu,
 hromadné odosielanie a návrat útočníka po resete hesla. Výsledkom je verdikt a zoznam indikátorov.</li>
-<li><strong>Časová os a odporúčané kroky</strong> – čo sa kedy stalo a čo urobiť ďalej.</li>
+<li><strong>Priebeh útoku a odporúčané kroky</strong> – graf po dňoch a minútach, kľúčové udalosti a čo urobiť ďalej.</li>
+<li><strong>Export pre AI</strong> – krátky podklad na druhý názor bez mien, adries a IP. Aj ten môže byť pre organizáciu osobným
+údajom, preto použite AI, ktorú má schválenú.</li>
 <li><strong>Balík dôkazov</strong> – HTML report, nezmenené odpovede zo služieb Microsoftu a ZIP so SHA-256.</li>
 <li><strong>Skrytie osobných údajov</strong> v okne, napríklad pri zdieľaní obrazovky.</li>
 <li><strong>Slovenčina a angličtina</strong>, report vznikne v oboch jazykoch.</li>
@@ -87,19 +89,23 @@ ich len na váš počítač. Obsahujú osobné údaje, preto ich chráňte a vy�
 <p>Bezplatne pre školy, ich zriaďovateľov, neziskové organizácie a osobné nekomerčné použitie. Celé znenie
 je v aplikácii.</p>
 
-<h2>Novinky vo verzii 1.0.4</h2>
+<h2>Novinky vo verzii 1.0.8</h2>
 <ul>
-<li><strong>Potvrdenie poverenia.</strong> Pred každým zberom treba potvrdiť, že máte poverenie konto vyšetrovať alebo že ide o vaše
-vlastné konto. Upozornenie je aj na stránke Nové vyšetrenie.</li>
-<li><strong>Presnejšie hlásenie o licencii.</strong> Pri každom nedostupnom zdroji vidno, či vyžaduje Entra ID P1 alebo P2.
-Riziko používateľa a jeho históriu Microsoft sprístupňuje len s P2, licencia Microsoft 365 A3 obsahuje P1.</li>
-<li><strong>Názov VPN.</strong> Pri prihláseniach z VPN vidno značku: NordVPN, Surfshark, Proton VPN alebo Mullvad. Pri sieťach,
-ktoré si prenajímajú viaceré VPN, a pri hostingoch vidno prevádzkovateľa siete.</li>
-<li><strong>Vlastná VPN používateľa.</strong> Keď relácia z VPN pokračuje v rovnakom prehliadači z dlhodobo používanej adresy, závažnosť
-je stredná a report odporučí overiť to s používateľom.</li>
+<li><strong>Priebeh útoku v reporte.</strong> Graf po dňoch, detail hlavnej časti po minútach a očíslované kľúčové udalosti: prvé správne
+heslo, prihlásenia, zmeny pravidiel, hromadná pošta, zásahy správcu a návrat po resete hesla.</li>
+<li><strong>Export pre AI.</strong> Tlačidlo pri výsledku pripraví krátky podklad na druhý názor umelej inteligencie. Mená, adresy, IP,
+predmety správ, názvy pravidiel, mestá a dátumy sú vynechané alebo nahradené značkami. Kľúč k značkám ostáva v počítači.</li>
+<li><strong>Odoslaná pošta z hlavnej adresy.</strong> Message trace hľadá všetky adresy konta. Predtým hľadal len prihlasovacie meno,
+takže pri kontách s inou hlavnou adresou nenašiel nič.</li>
+<li><strong>Pošta len zo sledovaného obdobia.</strong> Zber začína najnovšími správami a staré správy už nezaplnia limit ani výsledok.
+Keď sa limit predsa dosiahne, report to uvedie.</li>
+<li><strong>Menej falošných nálezov.</strong> Pravidlá schránky a súhlasy aplikáciám staršie než sledované obdobie majú strednú
+závažnosť, pri súhlase je dátum. Potvrdenia o prečítaní a služba Copilota sa už nehlásia ako podozrivé.</li>
+<li><strong>Rýchlejšie vyhodnotenie.</strong> Konto s 11 600 prihláseniami sa vyhodnotí do minúty namiesto piatich minút.</li>
+<li><strong>Menšie surové dáta.</strong> Veľké súbory v priečinku raw sa ukladajú bez odsadenia, obsah je rovnaký.</li>
 </ul>
 
-<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.8">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
 </article>
 </div></main>
 <footer class="sg-footer catalogfoot"><div class="sg-shell">

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T16:09:12Z",
+  "generated": "2026-12-27T19:30:27Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
@@ -54,17 +54,17 @@
       },
       "category": "Microsoft 365",
       "status": "stable",
-      "version": "1.0.4",
+      "version": "1.0.8",
       "released": "2026-12-27",
-      "tag": "investigator/v1.0.4",
+      "tag": "investigator/v1.0.8",
       "exe_name": "SITGinvestigator.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.4/SITGinvestigator.exe",
-      "exe_sha256": "1d156ed67a79f391f857e46de44be1f8245529ba6ef881d1d68c40e03d645c91",
-      "exe_size": 1059120,
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.8/SITGinvestigator.exe",
+      "exe_sha256": "8ce3f42fff92e778e5f95b4221ae8b2a66268109f290c78cd87786fab9298544",
+      "exe_size": 1079600,
       "page_url": "https://tools.skolskyit.guru/investigator/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4",
-      "notes": "- **Potvrdenie poverenia.** Pred každým zberom treba potvrdiť, že máte poverenie konto vyšetrovať alebo že ide o vaše\n  vlastné konto. Upozornenie je aj na stránke Nové vyšetrenie.\n- **Presnejšie hlásenie o licencii.** Pri každom nedostupnom zdroji vidno, či vyžaduje Entra ID P1 alebo P2.\n  Riziko používateľa a jeho históriu Microsoft sprístupňuje len s P2, licencia Microsoft 365 A3 obsahuje P1.\n- **Názov VPN.** Pri prihláseniach z VPN vidno značku: NordVPN, Surfshark, Proton VPN alebo Mullvad. Pri sieťach,\n  ktoré si prenajímajú viaceré VPN, a pri hostingoch vidno prevádzkovateľa siete.\n- **Vlastná VPN používateľa.** Keď relácia z VPN pokračuje v rovnakom prehliadači z dlhodobo používanej adresy, závažnosť\n  je stredná a report odporučí overiť to s používateľom.",
-      "notes_en": "- **Confirmation of authority.** Before every collection you confirm that you are authorised to investigate the account\n  or that it is your own. The notice is also on the New investigation page.\n- **More precise license message.** Each unavailable source now says whether it needs Entra ID P1 or P2.\n  Microsoft provides user risk and its history only with P2; the Microsoft 365 A3 license includes P1.\n- **VPN name.** Sign-ins from a VPN show the brand: NordVPN, Surfshark, Proton VPN or Mullvad. For networks rented by\n  several VPNs and for hosting, the network operator is shown.\n- **The user's own VPN.** When a session from a VPN continues in the same browser from an address used for a long time,\n  the severity is medium and the report recommends checking it with the user."
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.8",
+      "notes": "- **Priebeh útoku v reporte.** Graf po dňoch, detail hlavnej časti po minútach a očíslované kľúčové udalosti: prvé správne\n  heslo, prihlásenia, zmeny pravidiel, hromadná pošta, zásahy správcu a návrat po resete hesla.\n- **Export pre AI.** Tlačidlo pri výsledku pripraví krátky podklad na druhý názor umelej inteligencie. Mená, adresy, IP,\n  predmety správ, názvy pravidiel, mestá a dátumy sú vynechané alebo nahradené značkami. Kľúč k značkám ostáva v počítači.\n- **Odoslaná pošta z hlavnej adresy.** Message trace hľadá všetky adresy konta. Predtým hľadal len prihlasovacie meno,\n  takže pri kontách s inou hlavnou adresou nenašiel nič.\n- **Pošta len zo sledovaného obdobia.** Zber začína najnovšími správami a staré správy už nezaplnia limit ani výsledok.\n  Keď sa limit predsa dosiahne, report to uvedie.\n- **Menej falošných nálezov.** Pravidlá schránky a súhlasy aplikáciám staršie než sledované obdobie majú strednú\n  závažnosť, pri súhlase je dátum. Potvrdenia o prečítaní a služba Copilota sa už nehlásia ako podozrivé.\n- **Rýchlejšie vyhodnotenie.** Konto s 11 600 prihláseniami sa vyhodnotí do minúty namiesto piatich minút.\n- **Menšie surové dáta.** Veľké súbory v priečinku raw sa ukladajú bez odsadenia, obsah je rovnaký.",
+      "notes_en": "- **Course of the attack in the report.** A chart by day, the main part by minute and numbered key events: the first correct\n  password, sign-ins, rule changes, mass mailing, administrator actions and the return after the password reset.\n- **Export for AI.** A button next to the result prepares a short input for a second opinion of an AI. Names, addresses, IPs,\n  message subjects, names of rules, cities and dates are left out or replaced with labels. The key to the labels stays on the computer.\n- **Mail sent from the primary address.** The message trace searches all addresses of the account. It used to search only\n  the sign-in name and found nothing for accounts with a different primary address.\n- **Only mail from the investigated period.** Collection starts with the newest messages, so old ones no longer fill the\n  limit or the result. If the limit is still reached, the report says so.\n- **Fewer false findings.** Inbox rules and application consents older than the investigated period have medium severity,\n  and consents show their date. Read receipts and the Copilot service are no longer reported as suspicious.\n- **Faster evaluation.** An account with 11,600 sign-ins is evaluated in under a minute instead of five.\n- **Smaller raw data.** Large files in the raw folder are saved without indentation; the content is the same."
     },
     {
       "id": "otpgenerator",

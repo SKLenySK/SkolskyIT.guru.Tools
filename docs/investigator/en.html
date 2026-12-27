@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Investigator 1.0.4 | Tools | Školský IT Guru</title>
+<title>Investigator 1.0.8 | Tools | Školský IT Guru</title>
 <meta name="description" content="Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package.">
 <script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
 (function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
@@ -29,19 +29,19 @@
 <h1>Investigator</h1>
 <p class="sg-lead">Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package.</p>
 <div class="sg-row toolactions">
-<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.4/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download SITGinvestigator.exe</a>
-<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Release on GitHub</a>
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.8/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download SITGinvestigator.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.8">Release on GitHub</a>
 </div>
 </header>
-<section class="sg-card toolbox" aria-label="Version 1.0.4">
+<section class="sg-card toolbox" aria-label="Version 1.0.8">
 <dl class="sg-facts">
-<div><dt>Version</dt><dd>1.0.4</dd></div>
+<div><dt>Version</dt><dd>1.0.8</dd></div>
 <div><dt>Released</dt><dd>27 December 2026</dd></div>
-<div><dt>Size</dt><dd>1034 KB</dd></div>
+<div><dt>Size</dt><dd>1054 KB</dd></div>
 <div><dt>File signature</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
 <div><dt>Requirements</dt><dd>Windows 10/11 and an admin account with the Global Reader and Security Reader roles. No local administrator rights needed.</dd></div>
 </dl>
-<div class="sg-hash">SHA-256: 1d156ed67a79f391f857e46de44be1f8245529ba6ef881d1d68c40e03d645c91</div>
+<div class="sg-hash">SHA-256: 8ce3f42fff92e778e5f95b4221ae8b2a66268109f290c78cd87786fab9298544</div>
 </section>
 <article class="sg-prose">
 <p>Investigator helps a Microsoft 365 administrator find out whether someone has misused a user account. You
@@ -59,7 +59,9 @@ account.</p>
 forwarding, message trace and the unified audit log.</li>
 <li><strong>Assessment</strong> – suspicious IP addresses and countries, rules that hide or forward mail, mass mailing and
 an attacker returning after a password reset. The result is a verdict and a list of indicators.</li>
-<li><strong>Timeline and recommended steps</strong> – what happened when, and what to do next.</li>
+<li><strong>Course of the attack and recommended steps</strong> – charts by day and minute, key events and what to do next.</li>
+<li><strong>Export for AI</strong> – a short input for a second opinion without names, addresses or IPs. It can still be personal
+data for your organisation, so use an AI it has approved.</li>
 <li><strong>Evidence package</strong> – HTML report, unmodified responses from Microsoft services and a ZIP with SHA-256.</li>
 <li><strong>Hiding of personal data</strong> in the window, for example when sharing your screen.</li>
 <li><strong>Slovak and English</strong>, the report is created in both languages.</li>
@@ -91,19 +93,23 @@ investigate only accounts you are authorised to.</p>
 <p>Free for schools, their founding bodies, non-profit organisations and personal non-commercial use. The full
 text is in the app.</p>
 
-<h2>What's new in 1.0.4</h2>
+<h2>What's new in 1.0.8</h2>
 <ul>
-<li><strong>Confirmation of authority.</strong> Before every collection you confirm that you are authorised to investigate the account
-or that it is your own. The notice is also on the New investigation page.</li>
-<li><strong>More precise license message.</strong> Each unavailable source now says whether it needs Entra ID P1 or P2.
-Microsoft provides user risk and its history only with P2; the Microsoft 365 A3 license includes P1.</li>
-<li><strong>VPN name.</strong> Sign-ins from a VPN show the brand: NordVPN, Surfshark, Proton VPN or Mullvad. For networks rented by
-several VPNs and for hosting, the network operator is shown.</li>
-<li><strong>The user's own VPN.</strong> When a session from a VPN continues in the same browser from an address used for a long time,
-the severity is medium and the report recommends checking it with the user.</li>
+<li><strong>Course of the attack in the report.</strong> A chart by day, the main part by minute and numbered key events: the first correct
+password, sign-ins, rule changes, mass mailing, administrator actions and the return after the password reset.</li>
+<li><strong>Export for AI.</strong> A button next to the result prepares a short input for a second opinion of an AI. Names, addresses, IPs,
+message subjects, names of rules, cities and dates are left out or replaced with labels. The key to the labels stays on the computer.</li>
+<li><strong>Mail sent from the primary address.</strong> The message trace searches all addresses of the account. It used to search only
+the sign-in name and found nothing for accounts with a different primary address.</li>
+<li><strong>Only mail from the investigated period.</strong> Collection starts with the newest messages, so old ones no longer fill the
+limit or the result. If the limit is still reached, the report says so.</li>
+<li><strong>Fewer false findings.</strong> Inbox rules and application consents older than the investigated period have medium severity,
+and consents show their date. Read receipts and the Copilot service are no longer reported as suspicious.</li>
+<li><strong>Faster evaluation.</strong> An account with 11,600 sign-ins is evaluated in under a minute instead of five.</li>
+<li><strong>Smaller raw data.</strong> Large files in the raw folder are saved without indentation; the content is the same.</li>
 </ul>
 
-<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.8">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
 </article>
 </div></main>
 <footer class="sg-footer catalogfoot"><div class="sg-shell">
