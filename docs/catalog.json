@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T10:00:58Z",
+  "generated": "2026-12-27T13:36:50Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
@@ -44,6 +44,27 @@
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1",
       "notes": "- **Oprava aktualizácie pri spustení z PowerShellu 7.** Nová verzia sa stiahla, ale nenainštalovala.\r\n  Kto aplikáciu spúšťa z Prieskumníka alebo odkazom, toho sa chyba netýkala.\r\n  Ak sa vám z PowerShellu 7 nedarí aktualizovať na túto verziu, spustite aplikáciu raz z Prieskumníka.",
       "notes_en": "- **Fixed updating when the app is started from PowerShell 7.** The new version was downloaded but not\r\n  installed. Starting the app from File Explorer or a shortcut was not affected.\r\n  If updating to this version fails from PowerShell 7, start the app once from File Explorer."
+    },
+    {
+      "id": "investigator",
+      "name": "Investigator",
+      "summary": {
+        "en": "Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package.",
+        "sk": "Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov."
+      },
+      "category": "Microsoft 365",
+      "status": "stable",
+      "version": "1.0.3",
+      "released": "2026-12-25",
+      "tag": "investigator/v1.0.3",
+      "exe_name": "SITGinvestigator.exe",
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.3/SITGinvestigator.exe",
+      "exe_sha256": "82e89435e85fbf6438d46ae4751e2c64beb919b5ed081d9eaf58c995727fd638",
+      "exe_size": 1054512,
+      "page_url": "https://tools.skolskyit.guru/investigator/",
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3",
+      "notes": "- **Vyšetrenie podozrivého konta Microsoft 365** z jedného EXE súboru, bez inštalácie. Nástroj len číta.\n- **Zber** z Entra ID, prihlásení, auditu, Exchange Online a unified audit logu za posledných 1 až 180 dní.\n- **Vyhodnotenie** – verdikt, indikátory, časová os a odporúčané kroky.\n- **Balík dôkazov** – HTML report, surové dáta a ZIP so SHA-256.\n- **Slovenčina a angličtina**, svetlý a tmavý motív, skrytie osobných údajov v okne.",
+      "notes_en": "- **Investigation of a suspicious Microsoft 365 account** from a single EXE file, no installation. Read-only.\n- **Collection** from Entra ID, sign-ins, audit, Exchange Online and the unified audit log for the last 1 to 180 days.\n- **Assessment** – verdict, indicators, timeline and recommended steps.\n- **Evidence package** – HTML report, raw data and a ZIP with SHA-256.\n- **Slovak and English**, light and dark theme, hiding of personal data in the window."
     }
   ]
 }

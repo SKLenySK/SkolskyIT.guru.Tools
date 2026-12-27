@@ -1,0 +1,10 @@
+{
+  "id": "investigator",
+  "version": "1.0.3",
+  "url": "https://tools.skolskyit.guru/investigator/",
+  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.3/SITGinvestigator.exe",
+  "exe_sha256": "82e89435e85fbf6438d46ae4751e2c64beb919b5ed081d9eaf58c995727fd638",
+  "exe_size": 1054512,
+  "released": "2026-12-25",
+  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3"
+}

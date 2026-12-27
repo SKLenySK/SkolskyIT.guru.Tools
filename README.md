@@ -10,6 +10,7 @@ Free tools for managing Windows computers and Microsoft Intune.
 |---|---|---|---|
 | [Intune Monitor](https://tools.skolskyit.guru/intunemonitor/) | 1.2.2 | [SITGIntuneMonitor.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe) | Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP. |
 | [PrintProvisioner](https://tools.skolskyit.guru/printprovisioner/) | 1.2.1 | [SITGPrintProvisioner.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe) | Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá. |
+| [Investigator](https://tools.skolskyit.guru/investigator/) | 1.0.3 | [SITGinvestigator.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.3/SITGinvestigator.exe) | Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov. |
 <!-- TOOLS:END -->
 
 Všetky súbory sú podpísané certifikátom **Mgr. Michal Lenhart - IT services**. Pri každom vydaní je
