@@ -3,40 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
 <title>PrintProvisioner 1.2.1 | Tools | Školský IT Guru</title>
 <meta name="description" content="Builds a network printer installation package for Microsoft Intune, tests it and uploads it.">
+<script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
+(function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cal-sans-latin.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/sitg-ds.css?v=6972ef65deac">
+<link rel="stylesheet" href="../assets/site.css?v=6972ef65deac">
+<script src="../assets/sitg-ui.js?v=6972ef65deac" defer></script>
 </head>
-<body>
-<header class="site-header"><div class="container">
-<a class="brand" href="https://web.skolskyit.guru/" title="Školský IT Guru"><img src="../assets/logo.png" alt="Školský IT Guru" width="190" height="64"></a>
-<nav class="menu"><a href="https://web.skolskyit.guru/">Home</a><a href="https://web.skolskyit.guru/clanky">Articles</a><a href="https://web.skolskyit.guru/navody">Guides</a><a class="on" href="../en.html">Tools</a><a href="https://web.skolskyit.guru/powershell">PowerShell</a><a href="https://web.skolskyit.guru/o-autorovi">About</a><a href="https://web.skolskyit.guru/kontakt">Contact</a></nav>
-<nav class="lang"><a href="./">SK</a><a href="en.html" class="on">EN</a></nav>
+<body class="sg">
+<a class="sg-skip" href="#obsah">Skip to content</a>
+<header class="sg-header"><div class="sg-shell sg-bar">
+<a class="sg-brand" href="https://web.skolskyit.guru/" aria-label="Školský IT Guru – home"><img class="is-light" src="../assets/sitg-logo.webp" alt="" width="223" height="75"><img class="is-dark" src="../assets/sitg-logo-dark.webp" alt="" width="223" height="75"></a>
+<nav class="sg-nav" aria-label="Main navigation">
+<a href="../en.html" aria-current="true">Tools</a>
+<a href="https://web.skolskyit.guru/">web.skolskyit.guru</a>
+</nav>
+<nav class="sg-lang" aria-label="Language"><a href="./" lang="sk" hreflang="sk" aria-label="Slovenčina">SK</a><a href="en.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></nav>
 </div></header>
-<section class="hero"><div class="container">
+<main class="sg-main" id="obsah"><div class="sg-shell">
+<ol class="sg-crumbs"><li><a href="../en.html">Tools</a></li><li aria-current="page">PrintProvisioner</li></ol>
+<header class="sg-pagehead">
 <h1>PrintProvisioner</h1>
-<span class="plaque">Intune · Version 1.2.1</span>
-<p>Builds a network printer installation package for Microsoft Intune, tests it and uploads it.</p>
-<div class="actions">
-<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download SITGPrintProvisioner.exe</a>
-<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1">Release on GitHub</a>
+<p class="sg-lead">Builds a network printer installation package for Microsoft Intune, tests it and uploads it.</p>
+<div class="sg-row toolactions">
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download SITGPrintProvisioner.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1">Release on GitHub</a>
 </div>
-</div></section>
-<main><div class="container narrow">
-<div class="card">
-<div class="facts" style="margin-top:0">
-<div><span class="label">Version</span><span class="value">1.2.1</span></div>
-<div><span class="label">Released</span><span class="value">27 December 2026</span></div>
-<div><span class="label">Size</span><span class="value">384 KB</span></div>
-<div><span class="label">Download</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe">SITGPrintProvisioner.exe</a></span></div>
-</div>
-<p class="req"><strong>Requirements:</strong> Windows 10/11 and administrator rights. Uploading to Intune needs an account that can manage apps.</p>
-<div class="hash">SHA-256: d48931efb4146626342b8d0fe4cb8d4606cebde0ff63b289a9a3a470c1ae4e42</div>
-</div>
+</header>
+<section class="sg-card toolbox" aria-label="Version 1.2.1">
+<dl class="sg-facts">
+<div><dt>Version</dt><dd>1.2.1</dd></div>
+<div><dt>Released</dt><dd>27 December 2026</dd></div>
+<div><dt>Size</dt><dd>384 KB</dd></div>
+<div><dt>File signature</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
+<div><dt>Requirements</dt><dd>Windows 10/11 and administrator rights. Uploading to Intune needs an account that can manage apps.</dd></div>
+</dl>
+<div class="sg-hash">SHA-256: d48931efb4146626342b8d0fe4cb8d4606cebde0ff63b289a9a3a470c1ae4e42</div>
+</section>
+<article class="sg-prose">
 <p>PrintProvisioner turns network printer details and a driver folder into a complete installation package
 for Microsoft Intune (Win32 app). It can test the package on your computer and upload it to Intune.</p>
 <h2 id="moving-from-an-older-version">Moving from an older version</h2>
@@ -120,17 +127,16 @@ Contact and support: https://skolskyit.guru
 </code></pre>
 
 <h2>What's new in 1.2.1</h2>
-<div class="card notes"><ul>
+<ul>
 <li><strong>Fixed updating when the app is started from PowerShell 7.</strong> The new version was downloaded but not
 installed. Starting the app from File Explorer or a shortcut was not affected.
 If updating to this version fails from PowerShell 7, start the app once from File Explorer.</li>
 </ul>
-</div>
-<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
-<a class="back" href="../en.html">← All tools</a>
 
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+</article>
 </div></main>
-<footer class="site-footer"><div class="container">
+<footer class="sg-footer catalogfoot"><div class="sg-shell">
 <p>© 2026 Školský IT Guru · Files are signed with the certificate <strong>Mgr. Michal Lenhart - IT services</strong></p>
 <p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
 </div></footer>

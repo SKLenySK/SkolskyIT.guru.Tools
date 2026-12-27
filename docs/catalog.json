@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T05:29:33Z",
+  "generated": "2026-12-27T09:42:02Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
   "tools": [
     {
       "id": "intunemonitor",
       "name": "Intune Monitor",
       "summary": {
-        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.",
-        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP."
+        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.",
+        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP."
       },
       "category": "Intune",
       "status": "stable",
@@ -28,8 +28,8 @@
       "id": "printprovisioner",
       "name": "PrintProvisioner",
       "summary": {
-        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá.",
-        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it."
+        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it.",
+        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá."
       },
       "category": "Intune",
       "status": "stable",

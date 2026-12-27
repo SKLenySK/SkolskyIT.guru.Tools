@@ -3,43 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
 <title>Nástroje | Školský IT Guru</title>
 <meta name="description" content="Hotové aplikácie na správu počítačov so systémom Windows a Microsoft Intune. Podpísané, bez inštalácie, zadarmo.">
+<script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
+(function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/cal-sans-latin.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/inter-latin.woff2">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/sitg-ds.css?v=6972ef65deac">
+<link rel="stylesheet" href="assets/site.css?v=6972ef65deac">
+<script src="assets/sitg-ui.js?v=6972ef65deac" defer></script>
 </head>
-<body>
-<header class="site-header"><div class="container">
-<a class="brand" href="https://web.skolskyit.guru/" title="Školský IT Guru"><img src="assets/logo.png" alt="Školský IT Guru" width="190" height="64"></a>
-<nav class="menu"><a href="https://web.skolskyit.guru/">Domov</a><a href="https://web.skolskyit.guru/clanky">Články</a><a href="https://web.skolskyit.guru/navody">Návody</a><a class="on" href="index.html">Nástroje</a><a href="https://web.skolskyit.guru/powershell">PowerShell</a><a href="https://web.skolskyit.guru/o-autorovi">O autorovi</a><a href="https://web.skolskyit.guru/kontakt">Kontakt</a></nav>
-<nav class="lang"><a href="index.html" class="on">SK</a><a href="en.html">EN</a></nav>
+<body class="sg">
+<a class="sg-skip" href="#obsah">Preskočiť na obsah</a>
+<header class="sg-header"><div class="sg-shell sg-bar">
+<a class="sg-brand" href="https://web.skolskyit.guru/" aria-label="Školský IT Guru – domov"><img class="is-light" src="assets/sitg-logo.webp" alt="" width="223" height="75"><img class="is-dark" src="assets/sitg-logo-dark.webp" alt="" width="223" height="75"></a>
+<nav class="sg-nav" aria-label="Hlavná navigácia">
+<a href="./" aria-current="page">Nástroje</a>
+<a href="https://web.skolskyit.guru/">web.skolskyit.guru</a>
+</nav>
+<nav class="sg-lang" aria-label="Jazyk"><a href="./" lang="sk" hreflang="sk" aria-label="Slovenčina" aria-current="page">SK</a><a href="en.html" lang="en" hreflang="en" aria-label="English">EN</a></nav>
 </div></header>
-<section class="hero"><div class="container">
+<main class="sg-main" id="obsah"><div class="sg-shell">
+<header class="sg-hero cataloghero"><div>
+<span class="sg-tag">Bezplatné nástroje pre školských IT správcov</span>
 <h1>Nástroje</h1>
-<span class="plaque">Bezplatné nástroje pre školských IT správcov</span>
-<p>Hotové aplikácie na správu počítačov so systémom Windows a Microsoft Intune. Podpísané, bez inštalácie, zadarmo.</p>
-</div></section>
-<main><div class="container narrow">
-<div class="tools">
-<div class="card tool">
-<div class="top"><span class="cat">Intune</span><span class="ver">1.2.2</span></div>
-<h3><a href="intunemonitor/">Intune Monitor</a></h3>
+<p class="sg-lead">Hotové aplikácie na správu počítačov so systémom Windows a Microsoft Intune. Podpísané, bez inštalácie, zadarmo.</p>
+</div></header>
+<div class="sg-grid tools">
+<article class="sg-card">
+<div class="sg-meta"><span class="sg-tag">Intune</span><span>Verzia 1.2.2</span></div>
+<h2><a href="intunemonitor/">Intune Monitor</a></h2>
 <p>Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.</p>
-<div class="row"><a class="btn" href="intunemonitor/">Podrobnosti</a><a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Stiahnuť</a></div>
-</div>
-<div class="card tool">
-<div class="top"><span class="cat">Intune</span><span class="ver">1.2.1</span></div>
-<h3><a href="printprovisioner/">PrintProvisioner</a></h3>
+<div class="sg-row"><a class="sg-btn is-primary" href="intunemonitor/" aria-label="Podrobnosti: Intune Monitor">Podrobnosti</a><a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe" aria-label="Stiahnuť Intune Monitor"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť</a></div>
+</article>
+<article class="sg-card">
+<div class="sg-meta"><span class="sg-tag">Intune</span><span>Verzia 1.2.1</span></div>
+<h2><a href="printprovisioner/">PrintProvisioner</a></h2>
 <p>Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá.</p>
-<div class="row"><a class="btn" href="printprovisioner/">Podrobnosti</a><a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Stiahnuť</a></div>
+<div class="sg-row"><a class="sg-btn is-primary" href="printprovisioner/" aria-label="Podrobnosti: PrintProvisioner">Podrobnosti</a><a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe" aria-label="Stiahnuť PrintProvisioner"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť</a></div>
+</article>
 </div>
-</div>
-
 </div></main>
-<footer class="site-footer"><div class="container">
+<footer class="sg-footer catalogfoot"><div class="sg-shell">
 <p>© 2026 Školský IT Guru · Súbory sú podpísané certifikátom <strong>Mgr. Michal Lenhart - IT services</strong></p>
 <p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
 </div></footer>
