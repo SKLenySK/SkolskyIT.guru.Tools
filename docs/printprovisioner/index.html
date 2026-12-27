@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>PrintProvisioner 1.1.19 | Nástroje | Školský IT Guru</title>
+<title>PrintProvisioner 1.2.0 | Nástroje | Školský IT Guru</title>
 <meta name="description" content="Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá.">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cal-sans-latin.woff2">
@@ -19,23 +19,23 @@
 </div></header>
 <section class="hero"><div class="container">
 <h1>PrintProvisioner</h1>
-<span class="plaque">Intune · Verzia 1.1.19</span>
+<span class="plaque">Intune · Verzia 1.2.0</span>
 <p>Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá.</p>
 <div class="actions">
-<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.1.19/SITGPrintProvisioner.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Stiahnuť SITGPrintProvisioner.exe</a>
-<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.1.19">Vydanie na GitHube</a>
+<a class="btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.0/SITGPrintProvisioner.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Stiahnuť SITGPrintProvisioner.exe</a>
+<a class="btn ghost" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.0">Vydanie na GitHube</a>
 </div>
 </div></section>
 <main><div class="container narrow">
 <div class="card">
 <div class="facts" style="margin-top:0">
-<div><span class="label">Verzia</span><span class="value">1.1.19</span></div>
+<div><span class="label">Verzia</span><span class="value">1.2.0</span></div>
 <div><span class="label">Vydané</span><span class="value">27. 12. 2026</span></div>
-<div><span class="label">Veľkosť</span><span class="value">389 KB</span></div>
-<div><span class="label">Stiahnuť</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.1.19/SITGPrintProvisioner.exe">SITGPrintProvisioner.exe</a></span></div>
+<div><span class="label">Veľkosť</span><span class="value">383 KB</span></div>
+<div><span class="label">Stiahnuť</span><span class="value"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.0/SITGPrintProvisioner.exe">SITGPrintProvisioner.exe</a></span></div>
 </div>
 <p class="req"><strong>Požiadavky:</strong> Windows 10/11 a práva správcu. Na nahratie do Intune účet, ktorý môže spravovať aplikácie.</p>
-<div class="hash">SHA-256: 26c5d9d49427370509531693ad5eb090f08b56320840c42312861f45f17854ae</div>
+<div class="hash">SHA-256: d930412e3b45b12d8c971c226f071f012ec3181f0b35ad62d3df3b2b309f446c</div>
 </div>
 <p>PrintProvisioner pripraví z údajov o sieťovej tlačiarni a priečinka s ovládačom kompletný inštalačný
 balík pre Microsoft Intune (Win32 aplikácia). Balík vie otestovať na vašom počítači a nahrať do Intune.</p>
@@ -120,18 +120,19 @@ Copyright (c) 2026 Michal Lenhart / Skolsky IT guru (skolskyit.guru).
 Kontakt a podpora: https://skolskyit.guru
 </code></pre>
 
-<h2>Novinky vo verzii 1.1.19</h2>
+<h2>Novinky vo verzii 1.2.0</h2>
 <div class="card notes"><ul>
-<li><strong>Aktualizácie z GitHubu.</strong> Aplikácia hľadá nové verzie na stránke nástrojov SkolskyIT.guru na GitHube,
-nie na skolskyit.guru. Anonymná štatistika použitia (verzia a náhodné ID inštalácie) sa nemení.</li>
-<li><strong>Prechod z verzie 1.1.17 a starších treba urobiť raz ručne:</strong> stiahnite <code>SITGPrintProvisioner.exe</code>
-a nahraďte ním pôvodný súbor. Tieto verzie novú neprijmú samy, lebo je podpísaná obnoveným
-certifikátom. Projekty a nastavenia zostanú zachované.</li>
-<li>Ďalšie verzie sa už nainštalujú priamo z aplikácie, aj po budúcej obnove certifikátu.</li>
-<li>Aplikácia sa spustí aj na počítači, kde politika zakazuje spúšťanie skriptov PowerShell.</li>
+<li><strong>Nový vzhľad aplikácie</strong> so svetlým a tmavým motívom.</li>
+<li><strong>Sedem krokov v ľavom paneli.</strong> Pri každom vidno, či je hotový, čo treba opraviť a či je balík po zmene
+údajov ešte aktuálny. Kroky môžete otvárať v ľubovoľnom poradí.</li>
+<li><strong>Chyby priamo pri poliach.</strong> Keď niečo chýba, aplikácia otvorí príslušný krok a ukáže na dané pole.</li>
+<li><strong>Priebeh operácií.</strong> Pri balení, teste aj nahrávaní do Intune vidno, čo sa práve deje a ako dlho to trvá,
+pri nahrávaní aj percentá. Okno pritom reaguje a údaje projektu sú zamknuté.</li>
+<li><strong>Záznam operácií</strong> v spodnej časti okna sa dá zbaliť, filtrovať na chyby a varovania a skopírovať.</li>
+<li>Projekty (<code>.prcfg</code>) aj nastavenia zostávajú zachované.</li>
 </ul>
 </div>
-<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.1.19">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+<p class="more"><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.0">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
 <a class="back" href="../index.html">← Všetky nástroje</a>
 
 </div></main>

@@ -9,7 +9,7 @@ Free tools for managing Windows computers and Microsoft Intune.
 | Nástroj / Tool | Verzia | Stiahnuť / Download | Popis |
 |---|---|---|---|
 | [Intune Monitor](https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/) | 1.2.2 | [SITGIntuneMonitor.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe) | Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP. |
-| [PrintProvisioner](https://sklenysk.github.io/SkolskyIT.guru.Tools/printprovisioner/) | 1.1.19 | [SITGPrintProvisioner.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.1.19/SITGPrintProvisioner.exe) | Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá. |
+| [PrintProvisioner](https://sklenysk.github.io/SkolskyIT.guru.Tools/printprovisioner/) | 1.2.0 | [SITGPrintProvisioner.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.0/SITGPrintProvisioner.exe) | Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá. |
 <!-- TOOLS:END -->
 
 Všetky súbory sú podpísané certifikátom **Mgr. Michal Lenhart - IT services**. Pri každom vydaní je

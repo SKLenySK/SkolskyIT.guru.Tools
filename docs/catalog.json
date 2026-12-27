@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T23:11:30Z",
+  "generated": "2026-12-27T00:28:29Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
   "tools": [
     {
@@ -33,17 +33,17 @@
       },
       "category": "Intune",
       "status": "stable",
-      "version": "1.1.19",
+      "version": "1.2.0",
       "released": "2026-12-27",
-      "tag": "printprovisioner/v1.1.19",
+      "tag": "printprovisioner/v1.2.0",
       "exe_name": "SITGPrintProvisioner.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.1.19/SITGPrintProvisioner.exe",
-      "exe_sha256": "26c5d9d49427370509531693ad5eb090f08b56320840c42312861f45f17854ae",
-      "exe_size": 398128,
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.0/SITGPrintProvisioner.exe",
+      "exe_sha256": "d930412e3b45b12d8c971c226f071f012ec3181f0b35ad62d3df3b2b309f446c",
+      "exe_size": 391984,
       "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/printprovisioner/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.1.19",
-      "notes": "- **Aktualizácie z GitHubu.** Aplikácia hľadá nové verzie na stránke nástrojov SkolskyIT.guru na GitHube,\n  nie na skolskyit.guru. Anonymná štatistika použitia (verzia a náhodné ID inštalácie) sa nemení.\n- **Prechod z verzie 1.1.17 a starších treba urobiť raz ručne:** stiahnite `SITGPrintProvisioner.exe`\n  a nahraďte ním pôvodný súbor. Tieto verzie novú neprijmú samy, lebo je podpísaná obnoveným\n  certifikátom. Projekty a nastavenia zostanú zachované.\n- Ďalšie verzie sa už nainštalujú priamo z aplikácie, aj po budúcej obnove certifikátu.\n- Aplikácia sa spustí aj na počítači, kde politika zakazuje spúšťanie skriptov PowerShell.",
-      "notes_en": "- **Updates from GitHub.** The app looks for new versions on the SkolskyIT.guru tools page on GitHub\n  instead of skolskyit.guru. Anonymous usage statistics (version and a random installation ID) are unchanged.\n- **Moving from older versions (1.1.17 and earlier) must be done once by hand:** download\n  `SITGPrintProvisioner.exe` and replace the original file with it. Those versions do not accept the new\n  one by themselves because it is signed with a renewed certificate. Projects and settings are kept.\n- Later versions install directly from the app, even after the certificate is renewed again.\n- The app also starts on computers where policy blocks running PowerShell scripts."
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.0",
+      "notes": "- **Nový vzhľad aplikácie** so svetlým a tmavým motívom.\n- **Sedem krokov v ľavom paneli.** Pri každom vidno, či je hotový, čo treba opraviť a či je balík po zmene\n  údajov ešte aktuálny. Kroky môžete otvárať v ľubovoľnom poradí.\n- **Chyby priamo pri poliach.** Keď niečo chýba, aplikácia otvorí príslušný krok a ukáže na dané pole.\n- **Priebeh operácií.** Pri balení, teste aj nahrávaní do Intune vidno, čo sa práve deje a ako dlho to trvá,\n  pri nahrávaní aj percentá. Okno pritom reaguje a údaje projektu sú zamknuté.\n- **Záznam operácií** v spodnej časti okna sa dá zbaliť, filtrovať na chyby a varovania a skopírovať.\n- Projekty (`.prcfg`) aj nastavenia zostávajú zachované.",
+      "notes_en": "- **New look** with a light and a dark theme.\n- **Seven steps in the left panel.** Each one shows whether it is done, what needs fixing and whether the\n  package is still up to date after a change. Steps can be opened in any order.\n- **Errors right next to the fields.** If something is missing, the app opens the right step and points to\n  the field.\n- **Progress of operations.** Packing, testing and uploading to Intune show what is happening and for how\n  long, uploads also show a percentage. The window stays responsive and project data is locked meanwhile.\n- **Operation log** at the bottom of the window can be collapsed, filtered to errors and warnings, and copied.\n- Projects (`.prcfg`) and settings are kept."
     }
   ]
 }
