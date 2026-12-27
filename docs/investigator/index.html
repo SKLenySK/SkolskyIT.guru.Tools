@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Investigator 1.0.3 | Nástroje | Školský IT Guru</title>
+<title>Investigator 1.0.4 | Nástroje | Školský IT Guru</title>
 <meta name="description" content="Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov.">
 <script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
 (function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
@@ -29,25 +29,28 @@
 <h1>Investigator</h1>
 <p class="sg-lead">Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov.</p>
 <div class="sg-row toolactions">
-<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.3/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť SITGinvestigator.exe</a>
-<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3">Vydanie na GitHube</a>
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.4/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť SITGinvestigator.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Vydanie na GitHube</a>
 </div>
 </header>
-<section class="sg-card toolbox" aria-label="Verzia 1.0.3">
+<section class="sg-card toolbox" aria-label="Verzia 1.0.4">
 <dl class="sg-facts">
-<div><dt>Verzia</dt><dd>1.0.3</dd></div>
-<div><dt>Vydané</dt><dd>25. 12. 2026</dd></div>
-<div><dt>Veľkosť</dt><dd>1030 KB</dd></div>
+<div><dt>Verzia</dt><dd>1.0.4</dd></div>
+<div><dt>Vydané</dt><dd>27. 12. 2026</dd></div>
+<div><dt>Veľkosť</dt><dd>1034 KB</dd></div>
 <div><dt>Podpis súboru</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
 <div><dt>Požiadavky</dt><dd>Windows 10/11 a účet správcu s rolami Global Reader a Security Reader. Práva správcu počítača netreba.</dd></div>
 </dl>
-<div class="sg-hash">SHA-256: 82e89435e85fbf6438d46ae4751e2c64beb919b5ed081d9eaf58c995727fd638</div>
+<div class="sg-hash">SHA-256: 1d156ed67a79f391f857e46de44be1f8245529ba6ef881d1d68c40e03d645c91</div>
 </section>
 <article class="sg-prose">
 <p>Investigator pomáha správcovi Microsoft 365 zistiť, či niekto zneužil konto používateľa. Zadáte
 prihlasovacie meno, aplikácia zozbiera dostupné údaje, vyhodnotí ich a pripraví report s balíkom dôkazov.</p>
 <p><strong>Aplikácia konto ani nastavenia tenantu pri vyšetrovaní nemení, len číta.</strong> Reset hesla, zrušenie relácií
 či zmazanie pravidiel urobíte sami podľa odporúčaní v reporte.</p>
+<h2 id="kto-ju-smie-pouzit">Kto ju smie použiť</h2>
+<p>Aplikácia zhromažďuje osobné údaje používateľa. <strong>Použite ju, len ak máte poverenie riešiť bezpečnostné incidenty
+a máte konkrétne podozrenie.</strong> Nie je určená na sledovanie ľudí. Ak si ju chcete iba vyskúšať, zadajte vlastné konto.</p>
 <h2 id="co-vie">Čo vie</h2>
 <ul>
 <li><strong>Zber údajov</strong> – prihlásenia, metódy overenia, zmeny v adresári, detekcie rizika, pravidlá a preposielanie
@@ -84,16 +87,19 @@ ich len na váš počítač. Obsahujú osobné údaje, preto ich chráňte a vy�
 <p>Bezplatne pre školy, ich zriaďovateľov, neziskové organizácie a osobné nekomerčné použitie. Celé znenie
 je v aplikácii.</p>
 
-<h2>Novinky vo verzii 1.0.3</h2>
+<h2>Novinky vo verzii 1.0.4</h2>
 <ul>
-<li><strong>Vyšetrenie podozrivého konta Microsoft 365</strong> z jedného EXE súboru, bez inštalácie. Nástroj len číta.</li>
-<li><strong>Zber</strong> z Entra ID, prihlásení, auditu, Exchange Online a unified audit logu za posledných 1 až 180 dní.</li>
-<li><strong>Vyhodnotenie</strong> – verdikt, indikátory, časová os a odporúčané kroky.</li>
-<li><strong>Balík dôkazov</strong> – HTML report, surové dáta a ZIP so SHA-256.</li>
-<li><strong>Slovenčina a angličtina</strong>, svetlý a tmavý motív, skrytie osobných údajov v okne.</li>
+<li><strong>Potvrdenie poverenia.</strong> Pred každým zberom treba potvrdiť, že máte poverenie konto vyšetrovať alebo že ide o vaše
+vlastné konto. Upozornenie je aj na stránke Nové vyšetrenie.</li>
+<li><strong>Presnejšie hlásenie o licencii.</strong> Pri každom nedostupnom zdroji vidno, či vyžaduje Entra ID P1 alebo P2.
+Riziko používateľa a jeho históriu Microsoft sprístupňuje len s P2, licencia Microsoft 365 A3 obsahuje P1.</li>
+<li><strong>Názov VPN.</strong> Pri prihláseniach z VPN vidno značku: NordVPN, Surfshark, Proton VPN alebo Mullvad. Pri sieťach,
+ktoré si prenajímajú viaceré VPN, a pri hostingoch vidno prevádzkovateľa siete.</li>
+<li><strong>Vlastná VPN používateľa.</strong> Keď relácia z VPN pokračuje v rovnakom prehliadači z dlhodobo používanej adresy, závažnosť
+je stredná a report odporučí overiť to s používateľom.</li>
 </ul>
 
-<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
 </article>
 </div></main>
 <footer class="sg-footer catalogfoot"><div class="sg-shell">

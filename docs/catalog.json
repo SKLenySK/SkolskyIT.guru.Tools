@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T14:02:05Z",
+  "generated": "2026-12-27T16:09:12Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
@@ -54,17 +54,17 @@
       },
       "category": "Microsoft 365",
       "status": "stable",
-      "version": "1.0.3",
-      "released": "2026-12-25",
-      "tag": "investigator/v1.0.3",
+      "version": "1.0.4",
+      "released": "2026-12-27",
+      "tag": "investigator/v1.0.4",
       "exe_name": "SITGinvestigator.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.3/SITGinvestigator.exe",
-      "exe_sha256": "82e89435e85fbf6438d46ae4751e2c64beb919b5ed081d9eaf58c995727fd638",
-      "exe_size": 1054512,
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.4/SITGinvestigator.exe",
+      "exe_sha256": "1d156ed67a79f391f857e46de44be1f8245529ba6ef881d1d68c40e03d645c91",
+      "exe_size": 1059120,
       "page_url": "https://tools.skolskyit.guru/investigator/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3",
-      "notes": "- **Vyšetrenie podozrivého konta Microsoft 365** z jedného EXE súboru, bez inštalácie. Nástroj len číta.\n- **Zber** z Entra ID, prihlásení, auditu, Exchange Online a unified audit logu za posledných 1 až 180 dní.\n- **Vyhodnotenie** – verdikt, indikátory, časová os a odporúčané kroky.\n- **Balík dôkazov** – HTML report, surové dáta a ZIP so SHA-256.\n- **Slovenčina a angličtina**, svetlý a tmavý motív, skrytie osobných údajov v okne.",
-      "notes_en": "- **Investigation of a suspicious Microsoft 365 account** from a single EXE file, no installation. Read-only.\n- **Collection** from Entra ID, sign-ins, audit, Exchange Online and the unified audit log for the last 1 to 180 days.\n- **Assessment** – verdict, indicators, timeline and recommended steps.\n- **Evidence package** – HTML report, raw data and a ZIP with SHA-256.\n- **Slovak and English**, light and dark theme, hiding of personal data in the window."
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4",
+      "notes": "- **Potvrdenie poverenia.** Pred každým zberom treba potvrdiť, že máte poverenie konto vyšetrovať alebo že ide o vaše\n  vlastné konto. Upozornenie je aj na stránke Nové vyšetrenie.\n- **Presnejšie hlásenie o licencii.** Pri každom nedostupnom zdroji vidno, či vyžaduje Entra ID P1 alebo P2.\n  Riziko používateľa a jeho históriu Microsoft sprístupňuje len s P2, licencia Microsoft 365 A3 obsahuje P1.\n- **Názov VPN.** Pri prihláseniach z VPN vidno značku: NordVPN, Surfshark, Proton VPN alebo Mullvad. Pri sieťach,\n  ktoré si prenajímajú viaceré VPN, a pri hostingoch vidno prevádzkovateľa siete.\n- **Vlastná VPN používateľa.** Keď relácia z VPN pokračuje v rovnakom prehliadači z dlhodobo používanej adresy, závažnosť\n  je stredná a report odporučí overiť to s používateľom.",
+      "notes_en": "- **Confirmation of authority.** Before every collection you confirm that you are authorised to investigate the account\n  or that it is your own. The notice is also on the New investigation page.\n- **More precise license message.** Each unavailable source now says whether it needs Entra ID P1 or P2.\n  Microsoft provides user risk and its history only with P2; the Microsoft 365 A3 license includes P1.\n- **VPN name.** Sign-ins from a VPN show the brand: NordVPN, Surfshark, Proton VPN or Mullvad. For networks rented by\n  several VPNs and for hosting, the network operator is shown.\n- **The user's own VPN.** When a session from a VPN continues in the same browser from an address used for a long time,\n  the severity is medium and the report recommends checking it with the user."
     },
     {
       "id": "otpgenerator",

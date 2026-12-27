@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Investigator 1.0.3 | Tools | Školský IT Guru</title>
+<title>Investigator 1.0.4 | Tools | Školský IT Guru</title>
 <meta name="description" content="Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package.">
 <script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
 (function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
@@ -29,19 +29,19 @@
 <h1>Investigator</h1>
 <p class="sg-lead">Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package.</p>
 <div class="sg-row toolactions">
-<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.3/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download SITGinvestigator.exe</a>
-<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3">Release on GitHub</a>
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.4/SITGinvestigator.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download SITGinvestigator.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Release on GitHub</a>
 </div>
 </header>
-<section class="sg-card toolbox" aria-label="Version 1.0.3">
+<section class="sg-card toolbox" aria-label="Version 1.0.4">
 <dl class="sg-facts">
-<div><dt>Version</dt><dd>1.0.3</dd></div>
-<div><dt>Released</dt><dd>25 December 2026</dd></div>
-<div><dt>Size</dt><dd>1030 KB</dd></div>
+<div><dt>Version</dt><dd>1.0.4</dd></div>
+<div><dt>Released</dt><dd>27 December 2026</dd></div>
+<div><dt>Size</dt><dd>1034 KB</dd></div>
 <div><dt>File signature</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
 <div><dt>Requirements</dt><dd>Windows 10/11 and an admin account with the Global Reader and Security Reader roles. No local administrator rights needed.</dd></div>
 </dl>
-<div class="sg-hash">SHA-256: 82e89435e85fbf6438d46ae4751e2c64beb919b5ed081d9eaf58c995727fd638</div>
+<div class="sg-hash">SHA-256: 1d156ed67a79f391f857e46de44be1f8245529ba6ef881d1d68c40e03d645c91</div>
 </section>
 <article class="sg-prose">
 <p>Investigator helps a Microsoft 365 administrator find out whether someone has misused a user account. You
@@ -49,6 +49,10 @@ enter the sign-in name, and the app collects the available data, assesses it and
 an evidence package.</p>
 <p><strong>During an investigation the app only reads. It does not change the account or tenant settings.</strong> You reset
 the password, revoke sessions or delete rules yourself, following the recommendations in the report.</p>
+<h2 id="who-may-use-it">Who may use it</h2>
+<p>The app collects personal data of the user. <strong>Use it only if you are authorised to handle security incidents and
+have a specific suspicion.</strong> It is not meant for monitoring people. If you only want to try it out, enter your own
+account.</p>
 <h2 id="features">Features</h2>
 <ul>
 <li><strong>Data collection</strong> – sign-ins, authentication methods, directory changes, risk detections, mail rules and
@@ -87,16 +91,19 @@ investigate only accounts you are authorised to.</p>
 <p>Free for schools, their founding bodies, non-profit organisations and personal non-commercial use. The full
 text is in the app.</p>
 
-<h2>What's new in 1.0.3</h2>
+<h2>What's new in 1.0.4</h2>
 <ul>
-<li><strong>Investigation of a suspicious Microsoft 365 account</strong> from a single EXE file, no installation. Read-only.</li>
-<li><strong>Collection</strong> from Entra ID, sign-ins, audit, Exchange Online and the unified audit log for the last 1 to 180 days.</li>
-<li><strong>Assessment</strong> – verdict, indicators, timeline and recommended steps.</li>
-<li><strong>Evidence package</strong> – HTML report, raw data and a ZIP with SHA-256.</li>
-<li><strong>Slovak and English</strong>, light and dark theme, hiding of personal data in the window.</li>
+<li><strong>Confirmation of authority.</strong> Before every collection you confirm that you are authorised to investigate the account
+or that it is your own. The notice is also on the New investigation page.</li>
+<li><strong>More precise license message.</strong> Each unavailable source now says whether it needs Entra ID P1 or P2.
+Microsoft provides user risk and its history only with P2; the Microsoft 365 A3 license includes P1.</li>
+<li><strong>VPN name.</strong> Sign-ins from a VPN show the brand: NordVPN, Surfshark, Proton VPN or Mullvad. For networks rented by
+several VPNs and for hosting, the network operator is shown.</li>
+<li><strong>The user's own VPN.</strong> When a session from a VPN continues in the same browser from an address used for a long time,
+the severity is medium and the report recommends checking it with the user.</li>
 </ul>
 
-<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.3">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.4">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
 </article>
 </div></main>
 <footer class="sg-footer catalogfoot"><div class="sg-shell">
