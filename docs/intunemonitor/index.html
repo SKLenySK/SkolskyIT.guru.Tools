@@ -9,9 +9,9 @@
 (function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
-<link rel="stylesheet" href="../assets/sitg-ds.css?v=6972ef65deac">
-<link rel="stylesheet" href="../assets/site.css?v=6972ef65deac">
-<script src="../assets/sitg-ui.js?v=6972ef65deac" defer></script>
+<link rel="stylesheet" href="../assets/sitg-ds.css?v=6972ea23deac">
+<link rel="stylesheet" href="../assets/site.css?v=6972ea23deac">
+<script src="../assets/sitg-ui.js?v=6972ea23deac" defer></script>
 </head>
 <body class="sg">
 <a class="sg-skip" href="#obsah">Preskočiť na obsah</a>
@@ -152,7 +152,7 @@ to, čo sa práve načítava. Zavrie sa po úvodnom načítaní (najskôr po 6 s
 </article>
 </div></main>
 <footer class="sg-footer catalogfoot"><div class="sg-shell">
-<p>© 2026 Školský IT Guru · Súbory sú podpísané certifikátom <strong>Mgr. Michal Lenhart - IT services</strong></p>
+<p>© <span id="rok">2026</span><script>document.getElementById("rok").textContent=new Date().getFullYear()</script> Školský IT Guru · Súbory sú podpísané certifikátom <strong>Mgr. Michal Lenhart - IT services</strong></p>
 <p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
 </div></footer>
 </body>
