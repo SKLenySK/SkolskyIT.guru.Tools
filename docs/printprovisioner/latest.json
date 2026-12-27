@@ -1,10 +1,10 @@
 {
   "id": "printprovisioner",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/printprovisioner/",
-  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.0/SITGPrintProvisioner.exe",
-  "exe_sha256": "d930412e3b45b12d8c971c226f071f012ec3181f0b35ad62d3df3b2b309f446c",
-  "exe_size": 391984,
+  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe",
+  "exe_sha256": "d48931efb4146626342b8d0fe4cb8d4606cebde0ff63b289a9a3a470c1ae4e42",
+  "exe_size": 393008,
   "released": "2026-12-27",
-  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.0"
+  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1"
 }

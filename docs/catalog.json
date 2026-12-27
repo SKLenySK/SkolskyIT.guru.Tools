@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T00:28:29Z",
+  "generated": "2026-12-27T05:29:33Z",
   "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
   "tools": [
     {
       "id": "intunemonitor",
       "name": "Intune Monitor",
       "summary": {
-        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.",
-        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP."
+        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.",
+        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP."
       },
       "category": "Intune",
       "status": "stable",
@@ -28,22 +28,22 @@
       "id": "printprovisioner",
       "name": "PrintProvisioner",
       "summary": {
-        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it.",
-        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá."
+        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá.",
+        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it."
       },
       "category": "Intune",
       "status": "stable",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "released": "2026-12-27",
-      "tag": "printprovisioner/v1.2.0",
+      "tag": "printprovisioner/v1.2.1",
       "exe_name": "SITGPrintProvisioner.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.0/SITGPrintProvisioner.exe",
-      "exe_sha256": "d930412e3b45b12d8c971c226f071f012ec3181f0b35ad62d3df3b2b309f446c",
-      "exe_size": 391984,
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe",
+      "exe_sha256": "d48931efb4146626342b8d0fe4cb8d4606cebde0ff63b289a9a3a470c1ae4e42",
+      "exe_size": 393008,
       "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/printprovisioner/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.0",
-      "notes": "- **Nový vzhľad aplikácie** so svetlým a tmavým motívom.\n- **Sedem krokov v ľavom paneli.** Pri každom vidno, či je hotový, čo treba opraviť a či je balík po zmene\n  údajov ešte aktuálny. Kroky môžete otvárať v ľubovoľnom poradí.\n- **Chyby priamo pri poliach.** Keď niečo chýba, aplikácia otvorí príslušný krok a ukáže na dané pole.\n- **Priebeh operácií.** Pri balení, teste aj nahrávaní do Intune vidno, čo sa práve deje a ako dlho to trvá,\n  pri nahrávaní aj percentá. Okno pritom reaguje a údaje projektu sú zamknuté.\n- **Záznam operácií** v spodnej časti okna sa dá zbaliť, filtrovať na chyby a varovania a skopírovať.\n- Projekty (`.prcfg`) aj nastavenia zostávajú zachované.",
-      "notes_en": "- **New look** with a light and a dark theme.\n- **Seven steps in the left panel.** Each one shows whether it is done, what needs fixing and whether the\n  package is still up to date after a change. Steps can be opened in any order.\n- **Errors right next to the fields.** If something is missing, the app opens the right step and points to\n  the field.\n- **Progress of operations.** Packing, testing and uploading to Intune show what is happening and for how\n  long, uploads also show a percentage. The window stays responsive and project data is locked meanwhile.\n- **Operation log** at the bottom of the window can be collapsed, filtered to errors and warnings, and copied.\n- Projects (`.prcfg`) and settings are kept."
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1",
+      "notes": "- **Oprava aktualizácie pri spustení z PowerShellu 7.** Nová verzia sa stiahla, ale nenainštalovala.\r\n  Kto aplikáciu spúšťa z Prieskumníka alebo odkazom, toho sa chyba netýkala.\r\n  Ak sa vám z PowerShellu 7 nedarí aktualizovať na túto verziu, spustite aplikáciu raz z Prieskumníka.",
+      "notes_en": "- **Fixed updating when the app is started from PowerShell 7.** The new version was downloaded but not\r\n  installed. Starting the app from File Explorer or a shortcut was not affected.\r\n  If updating to this version fails from PowerShell 7, start the app once from File Explorer."
     }
   ]
 }
