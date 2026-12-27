@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T09:45:25Z",
-  "site": "https://sklenysk.github.io/SkolskyIT.guru.Tools",
+  "generated": "2026-12-27T10:00:58Z",
+  "site": "https://tools.skolskyit.guru",
   "tools": [
     {
       "id": "intunemonitor",
@@ -19,7 +19,7 @@
       "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe",
       "exe_sha256": "b7fdeca80dd167e71509c48dd5bbd72c88af9ab1406ed1e792092b371c96d3a0",
       "exe_size": 309552,
-      "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/intunemonitor/",
+      "page_url": "https://tools.skolskyit.guru/intunemonitor/",
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.2",
       "notes": "- **Úvodná obrazovka (splash)** pri štarte: logo SkolskyIT.guru Intune Monitor, verzia a priebežne\n  to, čo sa práve načítava. Zavrie sa po úvodnom načítaní (najskôr po 6 s).",
       "notes_en": "- **Splash screen** at startup: SkolskyIT.guru Intune Monitor artwork, the version and what is\n  being loaded right now. It closes after the initial load (after 6 s at the earliest)."
@@ -40,7 +40,7 @@
       "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe",
       "exe_sha256": "d48931efb4146626342b8d0fe4cb8d4606cebde0ff63b289a9a3a470c1ae4e42",
       "exe_size": 393008,
-      "page_url": "https://sklenysk.github.io/SkolskyIT.guru.Tools/printprovisioner/",
+      "page_url": "https://tools.skolskyit.guru/printprovisioner/",
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1",
       "notes": "- **Oprava aktualizácie pri spustení z PowerShellu 7.** Nová verzia sa stiahla, ale nenainštalovala.\r\n  Kto aplikáciu spúšťa z Prieskumníka alebo odkazom, toho sa chyba netýkala.\r\n  Ak sa vám z PowerShellu 7 nedarí aktualizovať na túto verziu, spustite aplikáciu raz z Prieskumníka.",
       "notes_en": "- **Fixed updating when the app is started from PowerShell 7.** The new version was downloaded but not\r\n  installed. Starting the app from File Explorer or a shortcut was not affected.\r\n  If updating to this version fails from PowerShell 7, start the app once from File Explorer."
