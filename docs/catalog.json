@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T19:30:27Z",
+  "generated": "2026-12-27T21:24:49Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
@@ -44,27 +44,6 @@
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1",
       "notes": "- **Oprava aktualizácie pri spustení z PowerShellu 7.** Nová verzia sa stiahla, ale nenainštalovala.\r\n  Kto aplikáciu spúšťa z Prieskumníka alebo odkazom, toho sa chyba netýkala.\r\n  Ak sa vám z PowerShellu 7 nedarí aktualizovať na túto verziu, spustite aplikáciu raz z Prieskumníka.",
       "notes_en": "- **Fixed updating when the app is started from PowerShell 7.** The new version was downloaded but not\r\n  installed. Starting the app from File Explorer or a shortcut was not affected.\r\n  If updating to this version fails from PowerShell 7, start the app once from File Explorer."
-    },
-    {
-      "id": "investigator",
-      "name": "Investigator",
-      "summary": {
-        "sk": "Preverí podozrivé konto Microsoft 365: zozbiera údaje, vyhodnotí ich a pripraví report s balíkom dôkazov.",
-        "en": "Checks a suspicious Microsoft 365 account: collects the data, assesses it and prepares a report with an evidence package."
-      },
-      "category": "Microsoft 365",
-      "status": "stable",
-      "version": "1.0.8",
-      "released": "2026-12-27",
-      "tag": "investigator/v1.0.8",
-      "exe_name": "SITGinvestigator.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/investigator/v1.0.8/SITGinvestigator.exe",
-      "exe_sha256": "8ce3f42fff92e778e5f95b4221ae8b2a66268109f290c78cd87786fab9298544",
-      "exe_size": 1079600,
-      "page_url": "https://tools.skolskyit.guru/investigator/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/investigator/v1.0.8",
-      "notes": "- **Priebeh útoku v reporte.** Graf po dňoch, detail hlavnej časti po minútach a očíslované kľúčové udalosti: prvé správne\n  heslo, prihlásenia, zmeny pravidiel, hromadná pošta, zásahy správcu a návrat po resete hesla.\n- **Export pre AI.** Tlačidlo pri výsledku pripraví krátky podklad na druhý názor umelej inteligencie. Mená, adresy, IP,\n  predmety správ, názvy pravidiel, mestá a dátumy sú vynechané alebo nahradené značkami. Kľúč k značkám ostáva v počítači.\n- **Odoslaná pošta z hlavnej adresy.** Message trace hľadá všetky adresy konta. Predtým hľadal len prihlasovacie meno,\n  takže pri kontách s inou hlavnou adresou nenašiel nič.\n- **Pošta len zo sledovaného obdobia.** Zber začína najnovšími správami a staré správy už nezaplnia limit ani výsledok.\n  Keď sa limit predsa dosiahne, report to uvedie.\n- **Menej falošných nálezov.** Pravidlá schránky a súhlasy aplikáciám staršie než sledované obdobie majú strednú\n  závažnosť, pri súhlase je dátum. Potvrdenia o prečítaní a služba Copilota sa už nehlásia ako podozrivé.\n- **Rýchlejšie vyhodnotenie.** Konto s 11 600 prihláseniami sa vyhodnotí do minúty namiesto piatich minút.\n- **Menšie surové dáta.** Veľké súbory v priečinku raw sa ukladajú bez odsadenia, obsah je rovnaký.",
-      "notes_en": "- **Course of the attack in the report.** A chart by day, the main part by minute and numbered key events: the first correct\n  password, sign-ins, rule changes, mass mailing, administrator actions and the return after the password reset.\n- **Export for AI.** A button next to the result prepares a short input for a second opinion of an AI. Names, addresses, IPs,\n  message subjects, names of rules, cities and dates are left out or replaced with labels. The key to the labels stays on the computer.\n- **Mail sent from the primary address.** The message trace searches all addresses of the account. It used to search only\n  the sign-in name and found nothing for accounts with a different primary address.\n- **Only mail from the investigated period.** Collection starts with the newest messages, so old ones no longer fill the\n  limit or the result. If the limit is still reached, the report says so.\n- **Fewer false findings.** Inbox rules and application consents older than the investigated period have medium severity,\n  and consents show their date. Read receipts and the Copilot service are no longer reported as suspicious.\n- **Faster evaluation.** An account with 11,600 sign-ins is evaluated in under a minute instead of five.\n- **Smaller raw data.** Large files in the raw folder are saved without indentation; the content is the same."
     },
     {
       "id": "otpgenerator",
