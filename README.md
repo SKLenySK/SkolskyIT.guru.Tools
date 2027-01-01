@@ -9,6 +9,7 @@ Free tools for managing Windows computers and Microsoft Intune.
 | Nástroj / Tool | Verzia | Stiahnuť / Download | Popis |
 |---|---|---|---|
 | [Intune Monitor](https://tools.skolskyit.guru/intunemonitor/) | 1.2.2 | [SITGIntuneMonitor.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/intunemonitor/v1.2.2/SITGIntuneMonitor.exe) | Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP. |
+| [Enrollment Analyzer](https://tools.skolskyit.guru/enrollmentanalyzer/) | 0.1.0 | [SITGenrollmentAnalyzer.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/enrollmentanalyzer/v0.1.0/SITGenrollmentAnalyzer.exe) | Zistí, prečo sa zariadenia nezapíšu do Intune, a poradí, ako to opraviť. Nastavenia tenantu len číta. |
 | [PrintProvisioner](https://tools.skolskyit.guru/printprovisioner/) | 1.2.1 | [SITGPrintProvisioner.exe](https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/printprovisioner/v1.2.1/SITGPrintProvisioner.exe) | Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá. |
 <!-- TOOLS:END -->
 

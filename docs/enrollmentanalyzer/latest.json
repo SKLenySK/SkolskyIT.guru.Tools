@@ -1,0 +1,10 @@
+{
+  "id": "enrollmentanalyzer",
+  "version": "0.1.0",
+  "url": "https://tools.skolskyit.guru/enrollmentanalyzer/",
+  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/enrollmentanalyzer/v0.1.0/SITGenrollmentAnalyzer.exe",
+  "exe_sha256": "3805520b6175aa8238026d6657e1c97064abcaad3bca6985ca3361da20ecbf02",
+  "exe_size": 273200,
+  "released": "2027-01-02",
+  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/enrollmentanalyzer/v0.1.0"
+}

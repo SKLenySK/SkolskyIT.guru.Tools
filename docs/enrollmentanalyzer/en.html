@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrollment Analyzer 0.1.0 | Tools | Školský IT Guru</title>
+<meta name="description" content="Finds out why devices fail to enroll in Intune and explains how to fix it. It only reads tenant settings.">
+<script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
+(function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
+<link rel="stylesheet" href="../assets/sitg-ds.css?v=6972ea23deac">
+<link rel="stylesheet" href="../assets/site.css?v=6972ea23deac">
+<script src="../assets/sitg-ui.js?v=6972ea23deac" defer></script>
+</head>
+<body class="sg">
+<a class="sg-skip" href="#obsah">Skip to content</a>
+<header class="sg-header"><div class="sg-shell sg-bar">
+<a class="sg-brand" href="https://web.skolskyit.guru/" aria-label="Školský IT Guru – home"><img class="is-light" src="../assets/sitg-logo.webp" alt="" width="223" height="75"><img class="is-dark" src="../assets/sitg-logo-dark.webp" alt="" width="223" height="75"></a>
+<nav class="sg-nav" aria-label="Main navigation">
+<a href="../en.html" aria-current="true">Tools</a>
+<a href="https://web.skolskyit.guru/">web.skolskyit.guru</a>
+</nav>
+<nav class="sg-lang" aria-label="Language"><a href="./" lang="sk" hreflang="sk" aria-label="Slovenčina">SK</a><a href="en.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></nav>
+</div></header>
+<main class="sg-main" id="obsah"><div class="sg-shell">
+<ol class="sg-crumbs"><li><a href="../en.html">Tools</a></li><li aria-current="page">Enrollment Analyzer</li></ol>
+<header class="sg-pagehead">
+<h1>Enrollment Analyzer</h1>
+<p class="sg-lead">Finds out why devices fail to enroll in Intune and explains how to fix it. It only reads tenant settings.</p>
+<div class="sg-row toolactions">
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/enrollmentanalyzer/v0.1.0/SITGenrollmentAnalyzer.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download SITGenrollmentAnalyzer.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/enrollmentanalyzer/v0.1.0">Release on GitHub</a>
+</div>
+</header>
+<section class="sg-card toolbox" aria-label="Version 0.1.0">
+<dl class="sg-facts">
+<div><dt>Version</dt><dd>0.1.0</dd></div>
+<div><dt>Released</dt><dd>2 January 2027</dd></div>
+<div><dt>Size</dt><dd>267 KB</dd></div>
+<div><dt>File signature</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
+<div><dt>Requirements</dt><dd>Windows 10/11 (64-bit) and an admin account with the Global Reader or Intune Administrator role. No local administrator rights needed.</dd></div>
+</dl>
+<div class="sg-hash">SHA-256: 3805520b6175aa8238026d6657e1c97064abcaad3bca6985ca3361da20ecbf02</div>
+</section>
+<article class="sg-prose">
+<p>Enrollment Analyzer helps Microsoft Intune administrators find out why devices fail to enroll. It reads
+settings and events from the tenant, evaluates them and shows the cause and the fix for each problem.</p>
+<p><strong>The app changes nothing in the tenant, it only reads.</strong> You make the fix yourself by following the instructions.</p>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Tenant readiness</strong> – licenses, MDM scope, enrollment restrictions and limits, Conditional Access, Windows Autopilot,
+the Managed Google Play connection, and Apple certificates and tokens.</li>
+<li><strong>Failures</strong> – what failed to enroll in the last 30 days and why.</li>
+<li><strong>Single case</strong> – enter a user or a device and see what is blocking the enrollment.</li>
+<li><strong>History</strong> – earlier analyses stay on the computer and can be opened again.</li>
+<li><strong>HTML report</strong> in Slovak and English.</li>
+</ul>
+<p>When a check lacks a permission or a license, the result says it cannot be determined, never that everything is fine.</p>
+<h2 id="first-release">First release</h2>
+<p>So far, Windows and Autopilot have been verified on a real tenant. The Android and Apple checks are based on Microsoft
+documentation and have only been run on test data, so confirm their results in the Intune admin center.</p>
+<h2 id="running-it">Running it</h2>
+<p>Download <code>SITGenrollmentAnalyzer.exe</code> and run it. No installation or local administrator rights are needed.
+Enter the tenant domain and sign in with an admin account in the browser. On first use, a Global Administrator may need
+to consent to read permissions for the <em>Microsoft Graph Command Line Tools</em> app.</p>
+<p>The file is signed with the <em>Mgr. Michal Lenhart – IT services</em> certificate. Until a new file builds
+reputation, Windows SmartScreen may show a warning – check the publisher and choose
+<em>More info → Run anyway</em>.</p>
+<p>The app does not look for new versions itself; you will find them on this page.</p>
+<h2 id="privacy">Privacy</h2>
+<p>The app sends no data or statistics to the author. It reads data directly from Microsoft Graph and stores it only on your
+computer, in <code>%LOCALAPPDATA%\SkolskyIT.guru\EnrollmentAnalyzer</code>. The data contains user and device names, so protect the
+downloaded data and reports and delete what you no longer need.</p>
+
+<h2>What's new in 0.1.0</h2>
+<ul>
+<li><strong>Tenant readiness.</strong> Licenses, MDM scope, enrollment restrictions, Autopilot, Conditional Access, Android and Apple.</li>
+<li><strong>Enrollment failures</strong> from the last 30 days with the cause and steps to fix it.</li>
+<li><strong>Single case.</strong> Analysis of one user or device.</li>
+<li><strong>HTML report</strong> in Slovak and English.</li>
+</ul>
+
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/enrollmentanalyzer/v0.1.0">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+</article>
+</div></main>
+<footer class="sg-footer catalogfoot"><div class="sg-shell">
+<p>© <span id="rok">2027</span><script>document.getElementById("rok").textContent=new Date().getFullYear()</script> Školský IT Guru · Files are signed with the certificate <strong>Mgr. Michal Lenhart - IT services</strong></p>
+<p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
+</div></footer>
+</body>
+</html>

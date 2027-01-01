@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrollment Analyzer 0.1.0 | Nástroje | Školský IT Guru</title>
+<meta name="description" content="Zistí, prečo sa zariadenia nezapíšu do Intune, a poradí, ako to opraviť. Nastavenia tenantu len číta.">
+<script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
+(function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
+<link rel="stylesheet" href="../assets/sitg-ds.css?v=6972ea23deac">
+<link rel="stylesheet" href="../assets/site.css?v=6972ea23deac">
+<script src="../assets/sitg-ui.js?v=6972ea23deac" defer></script>
+</head>
+<body class="sg">
+<a class="sg-skip" href="#obsah">Preskočiť na obsah</a>
+<header class="sg-header"><div class="sg-shell sg-bar">
+<a class="sg-brand" href="https://web.skolskyit.guru/" aria-label="Školský IT Guru – domov"><img class="is-light" src="../assets/sitg-logo.webp" alt="" width="223" height="75"><img class="is-dark" src="../assets/sitg-logo-dark.webp" alt="" width="223" height="75"></a>
+<nav class="sg-nav" aria-label="Hlavná navigácia">
+<a href="../" aria-current="true">Nástroje</a>
+<a href="https://web.skolskyit.guru/">web.skolskyit.guru</a>
+</nav>
+<nav class="sg-lang" aria-label="Jazyk"><a href="./" lang="sk" hreflang="sk" aria-label="Slovenčina" aria-current="page">SK</a><a href="en.html" lang="en" hreflang="en" aria-label="English">EN</a></nav>
+</div></header>
+<main class="sg-main" id="obsah"><div class="sg-shell">
+<ol class="sg-crumbs"><li><a href="../">Nástroje</a></li><li aria-current="page">Enrollment Analyzer</li></ol>
+<header class="sg-pagehead">
+<h1>Enrollment Analyzer</h1>
+<p class="sg-lead">Zistí, prečo sa zariadenia nezapíšu do Intune, a poradí, ako to opraviť. Nastavenia tenantu len číta.</p>
+<div class="sg-row toolactions">
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/enrollmentanalyzer/v0.1.0/SITGenrollmentAnalyzer.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť SITGenrollmentAnalyzer.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/enrollmentanalyzer/v0.1.0">Vydanie na GitHube</a>
+</div>
+</header>
+<section class="sg-card toolbox" aria-label="Verzia 0.1.0">
+<dl class="sg-facts">
+<div><dt>Verzia</dt><dd>0.1.0</dd></div>
+<div><dt>Vydané</dt><dd>2. 1. 2027</dd></div>
+<div><dt>Veľkosť</dt><dd>267 KB</dd></div>
+<div><dt>Podpis súboru</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
+<div><dt>Požiadavky</dt><dd>Windows 10/11 (64-bit) a účet správcu s rolou Global Reader alebo Intune Administrator. Práva správcu počítača netreba.</dd></div>
+</dl>
+<div class="sg-hash">SHA-256: 3805520b6175aa8238026d6657e1c97064abcaad3bca6985ca3361da20ecbf02</div>
+</section>
+<article class="sg-prose">
+<p>Enrollment Analyzer pomáha správcovi Microsoft Intune zistiť, prečo sa zariadenia nezapíšu do správy.
+Prečíta nastavenia a udalosti z tenantu, vyhodnotí ich a pri každom probléme ukáže príčinu a postup nápravy.</p>
+<p><strong>Aplikácia v tenante nič nemení, len číta.</strong> Opravu urobíte sami podľa návodu.</p>
+<h2 id="co-vie">Čo vie</h2>
+<ul>
+<li><strong>Pripravenosť tenantu</strong> – licencie, rozsah MDM, obmedzenia a limity zápisu, podmienený prístup, Windows Autopilot,
+prepojenie s Managed Google Play a certifikáty a tokeny Apple.</li>
+<li><strong>Zlyhania</strong> – čo sa za posledných 30 dní nezapísalo a z akého dôvodu.</li>
+<li><strong>Konkrétny prípad</strong> – zadáte používateľa alebo zariadenie a dozviete sa, čo jeho zápisu bráni.</li>
+<li><strong>História</strong> – staršie analýzy ostanú v počítači a dajú sa znova otvoriť.</li>
+<li><strong>HTML report</strong> po slovensky aj po anglicky.</li>
+</ul>
+<p>Keď na niektorú kontrolu chýba oprávnenie alebo licencia, výsledok je „Nedá sa zistiť“, nie „V poriadku“.</p>
+<h2 id="prve-vydanie">Prvé vydanie</h2>
+<p>Na skutočnom tenante je zatiaľ overený Windows a Autopilot. Kontroly pre Android a Apple vychádzajú z dokumentácie
+Microsoftu a prešli len na testovacích údajoch, preto si ich výsledok overte v centre správy Intune.</p>
+<h2 id="spustenie">Spustenie</h2>
+<p>Stiahnite <code>SITGenrollmentAnalyzer.exe</code> a spustite ho. Inštalácia ani práva správcu počítača nie sú potrebné.
+Zadajte doménu tenantu a prihláste sa v prehliadači účtom správcu. Pri prvom použití môže byť potrebný súhlas
+globálneho správcu s oprávneniami na čítanie pre aplikáciu <em>Microsoft Graph Command Line Tools</em>.</p>
+<p>Súbor je podpísaný certifikátom <em>Mgr. Michal Lenhart – IT services</em>. Kým nový súbor nezíska
+reputáciu, Windows SmartScreen môže zobraziť upozornenie – overte vydavateľa a zvoľte
+<em>Ďalšie informácie → Spustiť aj tak</em>.</p>
+<p>Novú verziu aplikácia sama nehľadá, nájdete ju na tejto stránke.</p>
+<h2 id="sukromie">Súkromie</h2>
+<p>Aplikácia neposiela autorovi žiadne údaje ani štatistiku. Údaje číta priamo z Microsoft Graphu a ukladá ich len na váš
+počítač, do priečinka <code>%LOCALAPPDATA%\SkolskyIT.guru\EnrollmentAnalyzer</code>. Obsahujú mená používateľov a zariadení,
+preto stiahnuté údaje aj reporty chráňte a nepotrebné zmažte.</p>
+
+<h2>Novinky vo verzii 0.1.0</h2>
+<ul>
+<li><strong>Pripravenosť tenantu.</strong> Licencie, rozsah MDM, obmedzenia zápisu, Autopilot, podmienený prístup, Android a Apple.</li>
+<li><strong>Zlyhania zápisu</strong> za posledných 30 dní s príčinou a postupom nápravy.</li>
+<li><strong>Konkrétny prípad.</strong> Rozbor jedného používateľa alebo zariadenia.</li>
+<li><strong>HTML report</strong> po slovensky aj po anglicky.</li>
+</ul>
+
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/enrollmentanalyzer/v0.1.0">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+</article>
+</div></main>
+<footer class="sg-footer catalogfoot"><div class="sg-shell">
+<p>© <span id="rok">2027</span><script>document.getElementById("rok").textContent=new Date().getFullYear()</script> Školský IT Guru · Súbory sú podpísané certifikátom <strong>Mgr. Michal Lenhart - IT services</strong></p>
+<p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
+</div></footer>
+</body>
+</html>

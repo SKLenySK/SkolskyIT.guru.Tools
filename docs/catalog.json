@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T21:29:06Z",
+  "generated": "2027-01-01T23:53:33Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
@@ -23,6 +23,27 @@
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/intunemonitor/v1.2.2",
       "notes": "- **Úvodná obrazovka (splash)** pri štarte: logo SkolskyIT.guru Intune Monitor, verzia a priebežne\n  to, čo sa práve načítava. Zavrie sa po úvodnom načítaní (najskôr po 6 s).",
       "notes_en": "- **Splash screen** at startup: SkolskyIT.guru Intune Monitor artwork, the version and what is\n  being loaded right now. It closes after the initial load (after 6 s at the earliest)."
+    },
+    {
+      "id": "enrollmentanalyzer",
+      "name": "Enrollment Analyzer",
+      "summary": {
+        "en": "Finds out why devices fail to enroll in Intune and explains how to fix it. It only reads tenant settings.",
+        "sk": "Zistí, prečo sa zariadenia nezapíšu do Intune, a poradí, ako to opraviť. Nastavenia tenantu len číta."
+      },
+      "category": "Intune",
+      "status": "beta",
+      "version": "0.1.0",
+      "released": "2027-01-02",
+      "tag": "enrollmentanalyzer/v0.1.0",
+      "exe_name": "SITGenrollmentAnalyzer.exe",
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/enrollmentanalyzer/v0.1.0/SITGenrollmentAnalyzer.exe",
+      "exe_sha256": "3805520b6175aa8238026d6657e1c97064abcaad3bca6985ca3361da20ecbf02",
+      "exe_size": 273200,
+      "page_url": "https://tools.skolskyit.guru/enrollmentanalyzer/",
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/enrollmentanalyzer/v0.1.0",
+      "notes": "- **Pripravenosť tenantu.** Licencie, rozsah MDM, obmedzenia zápisu, Autopilot, podmienený prístup, Android a Apple.\n- **Zlyhania zápisu** za posledných 30 dní s príčinou a postupom nápravy.\n- **Konkrétny prípad.** Rozbor jedného používateľa alebo zariadenia.\n- **HTML report** po slovensky aj po anglicky.",
+      "notes_en": "- **Tenant readiness.** Licenses, MDM scope, enrollment restrictions, Autopilot, Conditional Access, Android and Apple.\n- **Enrollment failures** from the last 30 days with the cause and steps to fix it.\n- **Single case.** Analysis of one user or device.\n- **HTML report** in Slovak and English."
     },
     {
       "id": "printprovisioner",
