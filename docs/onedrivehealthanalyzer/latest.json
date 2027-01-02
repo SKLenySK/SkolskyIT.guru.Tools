@@ -1,10 +1,10 @@
 {
   "id": "onedrivehealthanalyzer",
-  "version": "0.1.0",
+  "version": "0.8.1",
   "url": "https://tools.skolskyit.guru/onedrivehealthanalyzer/",
-  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/onedrivehealthanalyzer/v0.1.0/SITGonedriveHealthAnalyzer.exe",
-  "exe_sha256": "e7ad4e447f1fd40867f0f818fee43266b482b09a5218a4e45d0275e08a5fa8b0",
-  "exe_size": 441136,
+  "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/onedrivehealthanalyzer/v0.8.1/SITGonedriveHealthAnalyzer.exe",
+  "exe_sha256": "227aa796197961a88723bd442861129478dc0edafb9e329d678efcdd3bc79ac7",
+  "exe_size": 567088,
   "released": "2027-01-02",
-  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.1.0"
+  "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.8.1"
 }

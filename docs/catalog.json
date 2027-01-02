@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2027-01-02T15:05:33Z",
+  "generated": "2027-01-02T16:02:00Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
       "id": "intunemonitor",
       "name": "Intune Monitor",
       "summary": {
-        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP.",
-        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP."
+        "sk": "Živé sledovanie toho, čo Intune robí na počítači, a zber diagnostiky do ZIP.",
+        "en": "Live view of what Intune is doing on a computer, plus diagnostics collection into a ZIP."
       },
       "category": "Intune",
       "status": "stable",
@@ -28,8 +28,8 @@
       "id": "enrollmentanalyzer",
       "name": "Enrollment Analyzer",
       "summary": {
-        "en": "Finds out why devices fail to enroll in Intune and explains how to fix it. It only reads tenant settings.",
-        "sk": "Zistí, prečo sa zariadenia nezapíšu do Intune, a poradí, ako to opraviť. Nastavenia tenantu len číta."
+        "sk": "Zistí, prečo sa zariadenia nezapíšu do Intune, a poradí, ako to opraviť. Nastavenia tenantu len číta.",
+        "en": "Finds out why devices fail to enroll in Intune and explains how to fix it. It only reads tenant settings."
       },
       "category": "Intune",
       "status": "beta",
@@ -49,8 +49,8 @@
       "id": "printprovisioner",
       "name": "PrintProvisioner",
       "summary": {
-        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it.",
-        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá."
+        "sk": "Pripraví inštalačný balík sieťovej tlačiarne pre Microsoft Intune, otestuje ho a nahrá.",
+        "en": "Builds a network printer installation package for Microsoft Intune, tests it and uploads it."
       },
       "category": "Intune",
       "status": "stable",
@@ -70,22 +70,22 @@
       "id": "onedrivehealthanalyzer",
       "name": "OneDrive Health Analyzer",
       "summary": {
-        "en": "Finds out why OneDrive has trouble syncing: item counts, overfull folders, long paths and the client state. Read only.",
-        "sk": "Zistí, prečo má OneDrive problém so synchronizáciou: počet položiek, preplnené priečinky, dlhé cesty a stav klienta. Len číta."
+        "sk": "Zistí, prečo má OneDrive problém so synchronizáciou: počet položiek, preplnené priečinky, dlhé cesty a stav klienta. Vie ho aj reštartovať a resetovať.",
+        "en": "Finds out why OneDrive has trouble syncing: item counts, overfull folders, long paths and the client state. It can also restart and reset the client."
       },
       "category": "Microsoft 365",
       "status": "beta",
-      "version": "0.1.0",
+      "version": "0.8.1",
       "released": "2027-01-02",
-      "tag": "onedrivehealthanalyzer/v0.1.0",
+      "tag": "onedrivehealthanalyzer/v0.8.1",
       "exe_name": "SITGonedriveHealthAnalyzer.exe",
-      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/onedrivehealthanalyzer/v0.1.0/SITGonedriveHealthAnalyzer.exe",
-      "exe_sha256": "e7ad4e447f1fd40867f0f818fee43266b482b09a5218a4e45d0275e08a5fa8b0",
-      "exe_size": 441136,
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/onedrivehealthanalyzer/v0.8.1/SITGonedriveHealthAnalyzer.exe",
+      "exe_sha256": "227aa796197961a88723bd442861129478dc0edafb9e329d678efcdd3bc79ac7",
+      "exe_size": 567088,
       "page_url": "https://tools.skolskyit.guru/onedrivehealthanalyzer/",
-      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.1.0",
-      "notes": "- **Účty a umiestnenia.** Nájde účty OneDrive, knižnice SharePoint a skratky a ukáže stav, ktorý klient hlási Windowsu.\n- **Počty položiek.** Spočíta súbory a priečinky každého účtu a porovná ich s odporúčaním Microsoftu. Súbory nesťahuje.\n- **Preplnené priečinky.** Strom a tabuľka priečinkov, kontrola aj jedného zvoleného priečinka.\n- **Zistenia** s vysvetlením a ďalším krokom: dlhé cesty, nepovolené názvy, veľké súbory, možné konfliktné kópie, odkazy a ďalšie.\n- **Reporty** HTML, TXT, CSV a JSON, aj anonymizované.\n- **Príkazový riadok** s návratovými kódmi pre Intune a helpdesk.\n- **Automatická aktualizácia** s overením podpisu a SHA-256.",
-      "notes_en": "- **Accounts and places.** Finds OneDrive accounts, SharePoint libraries and shortcuts and shows the state the client reports to Windows.\n- **Item counts.** Counts files and folders of each account and compares them with the Microsoft recommendation. It downloads no files.\n- **Overfull folders.** A tree and a table of folders, and a check of a single chosen folder.\n- **Findings** with an explanation and a next step: long paths, invalid names, large files, possible conflict copies, links and more.\n- **Reports** in HTML, TXT, CSV and JSON, also anonymised.\n- **Command line** with exit codes for Intune and the helpdesk.\n- **Automatic updates** with signature and SHA-256 verification."
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.8.1",
+      "notes": "- **ZIP pre technika.** Jedno tlačidlo zbalí všetky reporty a log nástroja do súboru, ktorý stačí poslať. Aj anonymizovane, s heslom (AES-256) alebo bez neho.\n- **Opravy.** Spustenie, reštart a reset klienta OneDrive, vždy až po potvrdení. Aj z príkazového riadka cez `--repair`.\n- **Automatická inštalácia novej verzie** hneď po štarte. Dá sa vypnúť v Nastaveniach.\n- **Strom priečinkov** ukazuje počet položiek aj pri dlhom názve. OneDrive účtu označuje ikona namiesto slova.\n- **Úložisko** ukazuje koláčové grafy: dostupnosť súborov, veľkosť podľa účtov alebo priečinkov, podľa typu súborov a obsadenie disku.\n- **Úvodná obrazovka** pri štarte, kliknutím alebo klávesom Esc sa dá preskočiť.\n- **Anonymizácia** dôslednejšie čistí cesty v texte chýb.",
+      "notes_en": "- **ZIP for a technician.** One button packs all reports and the log of the tool into a file you can send, optionally anonymised, with a password (AES-256) or without.\n- **Repairs.** Start, restart and reset of the OneDrive client, always after you confirm. Also from the command line with `--repair`.\n- **Automatic installation of a new version** right after the start. It can be turned off in Settings.\n- **The folder tree** shows the item count even for a long name. An icon marks the OneDrive of an account instead of the word.\n- **Storage** shows ring charts: file availability, size by account or folder, by file type, and disk usage.\n- **A splash screen** at the start; a click or Esc skips it.\n- **Anonymisation** cleans paths in error texts more thoroughly."
     }
   ]
 }
