@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneDrive Health Analyzer 0.1.0 | Nástroje | Školský IT Guru</title>
+<meta name="description" content="Zistí, prečo má OneDrive problém so synchronizáciou: počet položiek, preplnené priečinky, dlhé cesty a stav klienta. Len číta.">
+<script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
+(function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
+<link rel="stylesheet" href="../assets/sitg-ds.css?v=6972ea23deac">
+<link rel="stylesheet" href="../assets/site.css?v=6972ea23deac">
+<script src="../assets/sitg-ui.js?v=6972ea23deac" defer></script>
+</head>
+<body class="sg">
+<a class="sg-skip" href="#obsah">Preskočiť na obsah</a>
+<header class="sg-header"><div class="sg-shell sg-bar">
+<a class="sg-brand" href="https://web.skolskyit.guru/" aria-label="Školský IT Guru – domov"><img class="is-light" src="../assets/sitg-logo.webp" alt="" width="223" height="75"><img class="is-dark" src="../assets/sitg-logo-dark.webp" alt="" width="223" height="75"></a>
+<nav class="sg-nav" aria-label="Hlavná navigácia">
+<a href="../" aria-current="true">Nástroje</a>
+<a href="https://web.skolskyit.guru/">web.skolskyit.guru</a>
+</nav>
+<nav class="sg-lang" aria-label="Jazyk"><a href="./" lang="sk" hreflang="sk" aria-label="Slovenčina" aria-current="page">SK</a><a href="en.html" lang="en" hreflang="en" aria-label="English">EN</a></nav>
+</div></header>
+<main class="sg-main" id="obsah"><div class="sg-shell">
+<ol class="sg-crumbs"><li><a href="../">Nástroje</a></li><li aria-current="page">OneDrive Health Analyzer</li></ol>
+<header class="sg-pagehead">
+<h1>OneDrive Health Analyzer</h1>
+<p class="sg-lead">Zistí, prečo má OneDrive problém so synchronizáciou: počet položiek, preplnené priečinky, dlhé cesty a stav klienta. Len číta.</p>
+<div class="sg-row toolactions">
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/onedrivehealthanalyzer/v0.1.0/SITGonedriveHealthAnalyzer.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Stiahnuť SITGonedriveHealthAnalyzer.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.1.0">Vydanie na GitHube</a>
+</div>
+</header>
+<section class="sg-card toolbox" aria-label="Verzia 0.1.0">
+<dl class="sg-facts">
+<div><dt>Verzia</dt><dd>0.1.0</dd></div>
+<div><dt>Vydané</dt><dd>2. 1. 2027</dd></div>
+<div><dt>Veľkosť</dt><dd>431 KB</dd></div>
+<div><dt>Podpis súboru</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
+<div><dt>Požiadavky</dt><dd>Windows 10/11 (64-bit) s klientom OneDrive. Práva správcu počítača netreba.</dd></div>
+</dl>
+<div class="sg-hash">SHA-256: e7ad4e447f1fd40867f0f818fee43266b482b09a5218a4e45d0275e08a5fa8b0</div>
+</section>
+<article class="sg-prose">
+<p>OneDrive Health Analyzer zistí, prečo má OneDrive na počítači problém so synchronizáciou. Spočíta, koľko položiek
+účet synchronizuje, nájde preplnené priečinky a pri každom zistení vysvetlí, čo znamená a čo s ním urobiť.</p>
+<p><strong>Aplikácia len číta.</strong> Súbory neotvára, takže sa z cloudu nič nestiahne, a nič nemaže ani nepresúva.</p>
+<h2 id="co-vie">Čo vie</h2>
+<ul>
+<li><strong>Účty a umiestnenia</strong> – pracovné aj osobné účty, knižnice SharePoint, skratky a stav, ktorý klient hlási Windowsu.</li>
+<li><strong>Počty položiek</strong> – porovnanie s odporúčaním Microsoftu, najviac 300 000 synchronizovaných položiek na účet.</li>
+<li><strong>Priečinky</strong> – koľko položiek je priamo v priečinku a koľko spolu s podpriečinkami. Dá sa skontrolovať aj jeden zvolený.</li>
+<li><strong>Zistenia</strong> – dlhé cesty, nepovolené názvy, príliš veľké súbory, možné konfliktné kópie, nezosynchronizované položky,
+málo miesta na disku. Pri každom je uvedené, či ide o limit Microsoftu, odporúčanie alebo odhad.</li>
+<li><strong>Reporty</strong> – HTML, TXT, CSV a JSON, na želanie bez mien, ciest a názvov súborov.</li>
+<li><strong>Príkazový riadok</strong> pre správcov, aj na spúšťanie cez Intune. Voľby a návratové kódy vypíše <code>--help</code>.</li>
+<li><strong>Slovenčina a angličtina</strong>, svetlý a tmavý vzhľad.</li>
+<li><strong>Automatické aktualizácie</strong> – aplikácia zistí novú verziu a po potvrdení ju stiahne, overí podpis a SHA-256 a spustí sa znova.</li>
+</ul>
+<h2 id="co-nevie">Čo nevie</h2>
+<p>Presný text chyby z okna OneDrivu sa takto zistiť nedá. Počty sú z tohto počítača, v cloude môže byť položiek viac.</p>
+<h2 id="prve-vydanie">Prvé vydanie</h2>
+<p>Overené je na Windows 11 s pracovnými účtami. Osobný účet OneDrive a samostatne synchronizovaná knižnica SharePoint
+prešli zatiaľ len testami na vymyslených údajoch.</p>
+<h2 id="spustenie">Spustenie</h2>
+<p>Stiahnite <code>SITGonedriveHealthAnalyzer.exe</code> a spustite ho pod účtom, ktorého OneDrive chcete skontrolovať. Inštalácia ani práva
+správcu počítača nie sú potrebné. Začnite tlačidlom <em>Úplná kontrola</em>.</p>
+<p>Súbor je podpísaný certifikátom <em>Mgr. Michal Lenhart – IT services</em>. Kým nový súbor nezíska
+reputáciu, Windows SmartScreen môže zobraziť upozornenie – overte vydavateľa a zvoľte
+<em>Ďalšie informácie → Spustiť aj tak</em>.</p>
+<h2 id="sukromie">Súkromie</h2>
+<p>Aplikácia nič neodosiela, všetko zostáva na počítači. Pri štarte len stiahne z tejto stránky malý súbor <code>latest.json</code>,
+aby zistila, či je nová verzia; v Nastaveniach sa to dá vypnúť. Report bez anonymizácie obsahuje mená, cesty a názvy
+súborov, preto ho posielajte len tomu, kto ich smie vidieť.</p>
+<h2 id="licencia">Licencia</h2>
+<p>Bezplatne pre školy a školské zariadenia všetkých stupňov, ich zriaďovateľov, jednotlivcov
+(osobné nekomerčné použitie), neziskové organizácie a ich dodávateľov IT služieb. Softvér sa nesmie
+predávať, meniť ani zverejňovať mimo tejto stránky; komerčné použitie len po dohode s autorom.
+Celé znenie je aj v aplikácii v časti <em>O nástroji a pomoc</em>.</p>
+<pre><code class="language-text">LICENČNÁ ZMLUVA – SkolskyIT.guru OneDrive Health Analyzer
+Bezplatné použitie v školách a na nekomerčné účely, verzia 1.0 (2. 1. 2027)
+
+1. Poskytovateľ a softvér
+Poskytovateľom a nositeľom autorských práv je Mgr. Michal Lenhart - IT services (ďalej
+„poskytovateľ“). Zmluva sa vzťahuje na aplikáciu SkolskyIT.guru OneDrive Health Analyzer, jej aktualizácie
+a dokumentáciu (ďalej „softvér“). Oficiálny zdroj softvéru:
+https://tools.skolskyit.guru/onedrivehealthanalyzer/
+
+2. Kto môže softvér používať bezplatne
+a) školy a školské zariadenia všetkých stupňov (materské, základné, stredné, vysoké, umelecké
+   školy, centrá voľného času a podobne),
+b) ich zriaďovatelia pri správe zariadení škôl,
+c) fyzické osoby na osobné, nekomerčné použitie,
+d) neziskové organizácie (napríklad občianske združenia, nadácie, neziskové organizácie
+   poskytujúce všeobecne prospešné služby) na nekomerčné účely,
+e) zamestnanci, dobrovoľníci a dodávatelia IT služieb subjektov podľa písmen a), b) a d), keď
+   pracujú pre ne
+(ďalej „oprávnený používateľ“).
+
+3. Rozsah licencie
+Poskytovateľ udeľuje oprávneným používateľom nevýhradnú, bezodplatnú, časovo a územne
+neobmedzenú licenciu softvér inštalovať a používať na ľubovoľnom počte svojich zariadení a na tento
+účel ho kopírovať a šíriť v rámci svojej organizácie v nezmenenej podobe.
+
+4. Obmedzenia
+Nie je dovolené:
+a) softvér predávať, prenajímať ani poskytovať za odplatu; dodávateľ IT služieb ho môže pri práci
+   pre oprávneného používateľa použiť, ale nesmie si za samotný softvér účtovať,
+b) softvér meniť, odstraňovať z neho podpis, údaje o autorovi alebo túto zmluvu,
+c) spätne prekladať softvér ani z neho získavať zdrojový kód, okrem prípadov, ktoré výslovne
+   povoľuje zákon,
+d) verejne zverejňovať kópie softvéru mimo oficiálneho zdroja; na softvér stačí odkázať.
+
+5. Iné použitie
+Komerčné použitie (napríklad správa počítačov firiem alebo platená služba pre iné subjekty ako
+oprávnených používateľov) je možné len na základe samostatnej dohody s poskytovateľom.
+
+6. Údaje
+Softvér neodosiela žiadne údaje o počítači ani používateľoch. Pri štarte stiahne z oficiálneho
+zdroja súbor latest.json, aby zistil, či je dostupná nová verzia. Report, ktorý
+softvér vytvorí, obsahuje osobné údaje (mená a UPN používateľov, cesty a názvy súborov), ak ho
+používateľ neuloží ako anonymizovaný.
+Za jeho uloženie a odovzdanie zodpovedá používateľ ako prevádzkovateľ podľa GDPR.
+
+7. Bez záruky
+Softvér sa poskytuje „tak, ako je“, bez akejkoľvek záruky. Poskytovateľ nezodpovedá za škodu
+vzniknutú jeho používaním v rozsahu, v akom to dovoľuje zákon. Softvér údaje len číta, úpravy podľa jeho
+odporúčaní robí používateľ na vlastnú zodpovednosť.
+
+8. Aktualizácie a zmeny zmluvy
+Poskytovateľ môže vydávať nové verzie softvéru a tejto zmluvy. Na každú verziu softvéru sa
+vzťahuje znenie zmluvy, ktoré je k nej priložené.
+
+9. Zánik licencie
+Pri porušení zmluvy licencia zaniká a používateľ softvér odstráni.
+
+10. Rozhodné právo
+Zmluva sa riadi právom Slovenskej republiky, najmä zákonom č. 185/2015 Z. z. (Autorský zákon).
+Inštaláciou alebo používaním softvéru používateľ vyjadruje súhlas s touto zmluvou.
+
+</code></pre>
+
+<h2>Novinky vo verzii 0.1.0</h2>
+<ul>
+<li><strong>Účty a umiestnenia.</strong> Nájde účty OneDrive, knižnice SharePoint a skratky a ukáže stav, ktorý klient hlási Windowsu.</li>
+<li><strong>Počty položiek.</strong> Spočíta súbory a priečinky každého účtu a porovná ich s odporúčaním Microsoftu. Súbory nesťahuje.</li>
+<li><strong>Preplnené priečinky.</strong> Strom a tabuľka priečinkov, kontrola aj jedného zvoleného priečinka.</li>
+<li><strong>Zistenia</strong> s vysvetlením a ďalším krokom: dlhé cesty, nepovolené názvy, veľké súbory, možné konfliktné kópie, odkazy a ďalšie.</li>
+<li><strong>Reporty</strong> HTML, TXT, CSV a JSON, aj anonymizované.</li>
+<li><strong>Príkazový riadok</strong> s návratovými kódmi pre Intune a helpdesk.</li>
+<li><strong>Automatická aktualizácia</strong> s overením podpisu a SHA-256.</li>
+</ul>
+
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.1.0">Vydanie na GitHube</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">Všetky vydania</a></p>
+</article>
+</div></main>
+<footer class="sg-footer catalogfoot"><div class="sg-shell">
+<p>© <span id="rok">2027</span><script>document.getElementById("rok").textContent=new Date().getFullYear()</script> Školský IT Guru · Súbory sú podpísané certifikátom <strong>Mgr. Michal Lenhart - IT services</strong></p>
+<p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneDrive Health Analyzer 0.1.0 | Tools | Školský IT Guru</title>
+<meta name="description" content="Finds out why OneDrive has trouble syncing: item counts, overfull folders, long paths and the client state. Read only.">
+<script>/* Nastaví tému skôr, než sa stránka vykreslí. Vkladá sa inline do <head>. */
+(function(d){var r=d.documentElement,p='auto',f=r.getAttribute('data-theme-force');r.classList.add('js');try{p=localStorage.getItem('sitg-theme')||'auto'}catch(e){}if(f){p=f}var k=p==='dark'||(p!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',k?'dark':'light');r.setAttribute('data-theme-pref',p)})(document);</script>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
+<link rel="stylesheet" href="../assets/sitg-ds.css?v=6972ea23deac">
+<link rel="stylesheet" href="../assets/site.css?v=6972ea23deac">
+<script src="../assets/sitg-ui.js?v=6972ea23deac" defer></script>
+</head>
+<body class="sg">
+<a class="sg-skip" href="#obsah">Skip to content</a>
+<header class="sg-header"><div class="sg-shell sg-bar">
+<a class="sg-brand" href="https://web.skolskyit.guru/" aria-label="Školský IT Guru – home"><img class="is-light" src="../assets/sitg-logo.webp" alt="" width="223" height="75"><img class="is-dark" src="../assets/sitg-logo-dark.webp" alt="" width="223" height="75"></a>
+<nav class="sg-nav" aria-label="Main navigation">
+<a href="../en.html" aria-current="true">Tools</a>
+<a href="https://web.skolskyit.guru/">web.skolskyit.guru</a>
+</nav>
+<nav class="sg-lang" aria-label="Language"><a href="./" lang="sk" hreflang="sk" aria-label="Slovenčina">SK</a><a href="en.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></nav>
+</div></header>
+<main class="sg-main" id="obsah"><div class="sg-shell">
+<ol class="sg-crumbs"><li><a href="../en.html">Tools</a></li><li aria-current="page">OneDrive Health Analyzer</li></ol>
+<header class="sg-pagehead">
+<h1>OneDrive Health Analyzer</h1>
+<p class="sg-lead">Finds out why OneDrive has trouble syncing: item counts, overfull folders, long paths and the client state. Read only.</p>
+<div class="sg-row toolactions">
+<a class="sg-btn is-primary" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/onedrivehealthanalyzer/v0.1.0/SITGonedriveHealthAnalyzer.exe"><svg class="sg-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download SITGonedriveHealthAnalyzer.exe</a>
+<a class="sg-btn" href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.1.0">Release on GitHub</a>
+</div>
+</header>
+<section class="sg-card toolbox" aria-label="Version 0.1.0">
+<dl class="sg-facts">
+<div><dt>Version</dt><dd>0.1.0</dd></div>
+<div><dt>Released</dt><dd>2 January 2027</dd></div>
+<div><dt>Size</dt><dd>431 KB</dd></div>
+<div><dt>File signature</dt><dd>Mgr. Michal Lenhart - IT services</dd></div>
+<div><dt>Requirements</dt><dd>Windows 10/11 (64-bit) with the OneDrive client. No local administrator rights needed.</dd></div>
+</dl>
+<div class="sg-hash">SHA-256: e7ad4e447f1fd40867f0f818fee43266b482b09a5218a4e45d0275e08a5fa8b0</div>
+</section>
+<article class="sg-prose">
+<p>OneDrive Health Analyzer finds out why OneDrive has trouble syncing on a computer. It counts how many items the account
+synchronises, finds overfull folders, and explains what each finding means and what to do about it.</p>
+<p><strong>The app only reads.</strong> It opens no files, so nothing is downloaded from the cloud, and it deletes and moves nothing.</p>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Accounts and places</strong> – work and personal accounts, SharePoint libraries, shortcuts and the state the client reports to Windows.</li>
+<li><strong>Item counts</strong> – compared with the Microsoft recommendation of at most 300,000 synchronised items per account.</li>
+<li><strong>Folders</strong> – how many items a folder holds directly and how many including subfolders. You can also check a single folder.</li>
+<li><strong>Findings</strong> – long paths, invalid names, files that are too large, possible conflict copies, items not in sync,
+low disk space. Each one says whether it is a Microsoft limit, a recommendation or an estimate.</li>
+<li><strong>Reports</strong> – HTML, TXT, CSV and JSON, optionally without names, paths and file names.</li>
+<li><strong>Command line</strong> for administrators, also for use with Intune. <code>--help</code> lists the options and exit codes.</li>
+<li><strong>Slovak and English</strong>, light and dark theme.</li>
+<li><strong>Automatic updates</strong> – the app finds a new version and, once you confirm, downloads it, verifies the signature and SHA-256 and restarts.</li>
+</ul>
+<h2 id="limitations">Limitations</h2>
+<p>The exact error text shown by OneDrive cannot be read this way. Counts come from this computer; the cloud may hold more items.</p>
+<h2 id="first-release">First release</h2>
+<p>Verified on Windows 11 with work accounts. A personal OneDrive account and a separately synchronised SharePoint library
+have so far only been tested with made-up data.</p>
+<h2 id="running-it">Running it</h2>
+<p>Download <code>SITGonedriveHealthAnalyzer.exe</code> and run it under the account whose OneDrive you want to check. No installation or local
+administrator rights are needed. Start with <em>Full scan</em>.</p>
+<p>The file is signed with the <em>Mgr. Michal Lenhart – IT services</em> certificate. Until a new file builds
+reputation, Windows SmartScreen may show a warning – check the publisher and choose
+<em>More info → Run anyway</em>.</p>
+<h2 id="privacy">Privacy</h2>
+<p>The app sends nothing, everything stays on the computer. At start it only downloads the small file <code>latest.json</code> from this
+page to see whether there is a new version; you can turn this off in Settings. A report that is not anonymised contains names,
+paths and file names, so send it only to people who may see them.</p>
+<h2 id="license">License</h2>
+<p>Free for schools and school facilities of all levels, their founders, individuals (personal non-commercial use),
+non-profit organisations and their IT service providers. The software may not be sold, modified or published outside this
+page; commercial use only by agreement with the author. The full text is also in the app under <em>About and help</em>.</p>
+<pre><code class="language-text">LICENSE AGREEMENT – SkolskyIT.guru OneDrive Health Analyzer
+Free use in schools and for non-commercial purposes, version 1.0 (2 January 2027)
+
+1. Licensor and software
+The licensor and copyright holder is Mgr. Michal Lenhart - IT services (the &quot;licensor&quot;). This
+agreement covers the SkolskyIT.guru OneDrive Health Analyzer application, its updates and documentation
+(the &quot;software&quot;). Official source of the software:
+https://tools.skolskyit.guru/onedrivehealthanalyzer/
+
+2. Who may use the software free of charge
+a) schools and school facilities of all levels (nursery, primary, secondary, universities,
+   art schools, leisure centres and similar),
+b) their founders (governing bodies) when managing school devices,
+c) individuals for personal, non-commercial use,
+d) non-profit organisations (for example civic associations, foundations, non-profit
+   organisations providing public-benefit services) for non-commercial purposes,
+e) employees, volunteers and IT service providers of the parties under a), b) and d) when
+   working for them
+(each an &quot;eligible user&quot;).
+
+3. Scope of the license
+The licensor grants eligible users a non-exclusive, free, perpetual and worldwide license to
+install and use the software on any number of their own devices and, for this purpose, to copy
+and distribute it unchanged within their organisation.
+
+4. Restrictions
+You may not:
+a) sell, rent or provide the software for a fee; an IT service provider may use it while working
+   for an eligible user but may not charge for the software itself,
+b) modify the software or remove its signature, author information or this agreement,
+c) decompile the software or extract its source code, except where the law expressly allows it,
+d) publish copies of the software outside the official source; link to it instead.
+
+5. Other use
+Commercial use (for example managing company computers or a paid service for parties other
+than eligible users) requires a separate agreement with the licensor.
+
+6. Data
+The software sends no data about the computer or its users. At startup it downloads the
+latest.json file from the official source to check whether a new version is available. A
+report created by the software contains personal data (user names and UPNs, paths and file names)
+unless the user saves it as anonymised. The user, as the controller under the GDPR, is responsible for storing and
+sharing it.
+
+7. No warranty
+The software is provided &quot;as is&quot;, without warranty of any kind. To the extent permitted by law,
+the licensor is not liable for any damage arising from its use. The software only reads data; changes made
+after its recommendations are made by the user at their own risk.
+
+8. Updates and changes to the agreement
+The licensor may release new versions of the software and of this agreement. Each version of the
+software is covered by the version of the agreement supplied with it.
+
+9. Termination
+If the agreement is breached, the license ends and the user must remove the software.
+
+10. Governing law
+This agreement is governed by the law of the Slovak Republic, in particular Act No. 185/2015 Coll.
+(Copyright Act). By installing or using the software the user accepts this agreement.
+
+</code></pre>
+
+<h2>What's new in 0.1.0</h2>
+<ul>
+<li><strong>Accounts and places.</strong> Finds OneDrive accounts, SharePoint libraries and shortcuts and shows the state the client reports to Windows.</li>
+<li><strong>Item counts.</strong> Counts files and folders of each account and compares them with the Microsoft recommendation. It downloads no files.</li>
+<li><strong>Overfull folders.</strong> A tree and a table of folders, and a check of a single chosen folder.</li>
+<li><strong>Findings</strong> with an explanation and a next step: long paths, invalid names, large files, possible conflict copies, links and more.</li>
+<li><strong>Reports</strong> in HTML, TXT, CSV and JSON, also anonymised.</li>
+<li><strong>Command line</strong> with exit codes for Intune and the helpdesk.</li>
+<li><strong>Automatic updates</strong> with signature and SHA-256 verification.</li>
+</ul>
+
+<p><a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.1.0">Release on GitHub</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases">All releases</a></p>
+</article>
+</div></main>
+<footer class="sg-footer catalogfoot"><div class="sg-shell">
+<p>© <span id="rok">2027</span><script>document.getElementById("rok").textContent=new Date().getFullYear()</script> Školský IT Guru · Files are signed with the certificate <strong>Mgr. Michal Lenhart - IT services</strong></p>
+<p><a href="https://web.skolskyit.guru/">web.skolskyit.guru</a> · <a href="https://github.com/SKLenySK/SkolskyIT.guru.Tools">GitHub</a></p>
+</div></footer>
+</body>
+</html>

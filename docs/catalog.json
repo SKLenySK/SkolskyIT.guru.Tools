@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T23:53:33Z",
+  "generated": "2027-01-02T15:05:33Z",
   "site": "https://tools.skolskyit.guru",
   "tools": [
     {
@@ -65,6 +65,27 @@
       "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/printprovisioner/v1.2.1",
       "notes": "- **Oprava aktualizácie pri spustení z PowerShellu 7.** Nová verzia sa stiahla, ale nenainštalovala.\r\n  Kto aplikáciu spúšťa z Prieskumníka alebo odkazom, toho sa chyba netýkala.\r\n  Ak sa vám z PowerShellu 7 nedarí aktualizovať na túto verziu, spustite aplikáciu raz z Prieskumníka.",
       "notes_en": "- **Fixed updating when the app is started from PowerShell 7.** The new version was downloaded but not\r\n  installed. Starting the app from File Explorer or a shortcut was not affected.\r\n  If updating to this version fails from PowerShell 7, start the app once from File Explorer."
+    },
+    {
+      "id": "onedrivehealthanalyzer",
+      "name": "OneDrive Health Analyzer",
+      "summary": {
+        "en": "Finds out why OneDrive has trouble syncing: item counts, overfull folders, long paths and the client state. Read only.",
+        "sk": "Zistí, prečo má OneDrive problém so synchronizáciou: počet položiek, preplnené priečinky, dlhé cesty a stav klienta. Len číta."
+      },
+      "category": "Microsoft 365",
+      "status": "beta",
+      "version": "0.1.0",
+      "released": "2027-01-02",
+      "tag": "onedrivehealthanalyzer/v0.1.0",
+      "exe_name": "SITGonedriveHealthAnalyzer.exe",
+      "exe_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/download/onedrivehealthanalyzer/v0.1.0/SITGonedriveHealthAnalyzer.exe",
+      "exe_sha256": "e7ad4e447f1fd40867f0f818fee43266b482b09a5218a4e45d0275e08a5fa8b0",
+      "exe_size": 441136,
+      "page_url": "https://tools.skolskyit.guru/onedrivehealthanalyzer/",
+      "release_url": "https://github.com/SKLenySK/SkolskyIT.guru.Tools/releases/tag/onedrivehealthanalyzer/v0.1.0",
+      "notes": "- **Účty a umiestnenia.** Nájde účty OneDrive, knižnice SharePoint a skratky a ukáže stav, ktorý klient hlási Windowsu.\n- **Počty položiek.** Spočíta súbory a priečinky každého účtu a porovná ich s odporúčaním Microsoftu. Súbory nesťahuje.\n- **Preplnené priečinky.** Strom a tabuľka priečinkov, kontrola aj jedného zvoleného priečinka.\n- **Zistenia** s vysvetlením a ďalším krokom: dlhé cesty, nepovolené názvy, veľké súbory, možné konfliktné kópie, odkazy a ďalšie.\n- **Reporty** HTML, TXT, CSV a JSON, aj anonymizované.\n- **Príkazový riadok** s návratovými kódmi pre Intune a helpdesk.\n- **Automatická aktualizácia** s overením podpisu a SHA-256.",
+      "notes_en": "- **Accounts and places.** Finds OneDrive accounts, SharePoint libraries and shortcuts and shows the state the client reports to Windows.\n- **Item counts.** Counts files and folders of each account and compares them with the Microsoft recommendation. It downloads no files.\n- **Overfull folders.** A tree and a table of folders, and a check of a single chosen folder.\n- **Findings** with an explanation and a next step: long paths, invalid names, large files, possible conflict copies, links and more.\n- **Reports** in HTML, TXT, CSV and JSON, also anonymised.\n- **Command line** with exit codes for Intune and the helpdesk.\n- **Automatic updates** with signature and SHA-256 verification."
     }
   ]
 }
